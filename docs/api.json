@@ -1,7 +1,7 @@
 {
 	"schemaVersion": "2.0",
 	"id": 0,
-	"name": "mcp-typescribe",
+	"name": "@iflow-mcp/mcp-typescribe",
 	"variant": "project",
 	"kind": 1,
 	"flags": {},
@@ -22,7 +22,7 @@
 						"kind": "inline-tag",
 						"tag": "@link",
 						"text": "tasks",
-						"target": 155
+						"target": 157
 					},
 					{
 						"kind": "text",
@@ -32,7 +32,7 @@
 						"kind": "inline-tag",
 						"tag": "@link",
 						"text": "users",
-						"target": 139
+						"target": 141
 					},
 					{
 						"kind": "text",
@@ -52,7 +52,7 @@
 			},
 			"children": [
 				{
-					"id": 236,
+					"id": 238,
 					"name": "calculateEstimatedCompletion",
 					"variant": "reference",
 					"kind": 4194304,
@@ -61,13 +61,14 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 196,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L196"
 						}
 					],
-					"target": 216
+					"target": 218
 				},
 				{
-					"id": 231,
+					"id": 233,
 					"name": "filterTasks",
 					"variant": "reference",
 					"kind": 4194304,
@@ -76,13 +77,14 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 41,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L41"
 						}
 					],
-					"target": 179
+					"target": 181
 				},
 				{
-					"id": 234,
+					"id": 236,
 					"name": "formatTask",
 					"variant": "reference",
 					"kind": 4194304,
@@ -91,28 +93,32 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 132,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L132"
 						},
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 143,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L143"
 						},
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 154,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L154"
 						},
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 164,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L164"
 						}
 					],
-					"target": 198
+					"target": 200
 				},
 				{
-					"id": 235,
+					"id": 237,
 					"name": "isAdmin",
 					"variant": "reference",
 					"kind": 4194304,
@@ -121,13 +127,14 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 185,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L185"
 						}
 					],
-					"target": 211
+					"target": 213
 				},
 				{
-					"id": 222,
+					"id": 224,
 					"name": "Kerle",
 					"variant": "reference",
 					"kind": 4194304,
@@ -136,18 +143,20 @@
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 111,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L111"
 						},
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 128,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L128"
 						}
 					],
-					"target": 139
+					"target": 141
 				},
 				{
-					"id": 233,
+					"id": 235,
 					"name": "kopiera",
 					"variant": "reference",
 					"kind": 4194304,
@@ -156,13 +165,14 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 112,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L112"
 						}
 					],
-					"target": 194
+					"target": 196
 				},
 				{
-					"id": 221,
+					"id": 223,
 					"name": "Priority",
 					"variant": "reference",
 					"kind": 4194304,
@@ -171,18 +181,20 @@
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 24,
-							"character": 12
+							"character": 12,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L24"
 						},
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 73,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L73"
 						}
 					],
-					"target": 130
+					"target": 132
 				},
 				{
-					"id": 230,
+					"id": 232,
 					"name": "sortByDueDate",
 					"variant": "reference",
 					"kind": 4194304,
@@ -191,13 +203,14 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 26,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L26"
 						}
 					],
-					"target": 175
+					"target": 177
 				},
 				{
-					"id": 229,
+					"id": 231,
 					"name": "sortByPriority",
 					"variant": "reference",
 					"kind": 4194304,
@@ -206,13 +219,14 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 16,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L16"
 						}
 					],
-					"target": 171
+					"target": 173
 				},
 				{
-					"id": 232,
+					"id": 234,
 					"name": "summarizeTasksByStatus",
 					"variant": "reference",
 					"kind": 4194304,
@@ -221,13 +235,14 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 89,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L89"
 						}
 					],
-					"target": 190
+					"target": 192
 				},
 				{
-					"id": 227,
+					"id": 229,
 					"name": "TaschgInEcht",
 					"variant": "reference",
 					"kind": 4194304,
@@ -236,13 +251,14 @@
 						{
 							"fileName": "src/sample-api/taschg-maenaedscha.ts",
 							"line": 39,
-							"character": 13
+							"character": 13,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L39"
 						}
 					],
-					"target": 42
+					"target": 44
 				},
 				{
-					"id": 228,
+					"id": 230,
 					"name": "TaschgMaenaedscha",
 					"variant": "reference",
 					"kind": 4194304,
@@ -251,13 +267,14 @@
 						{
 							"fileName": "src/sample-api/taschg-maenaedscha.ts",
 							"line": 178,
-							"character": 13
+							"character": 13,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L178"
 						}
 					],
-					"target": 87
+					"target": 89
 				},
 				{
-					"id": 224,
+					"id": 226,
 					"name": "TaskOptions",
 					"variant": "reference",
 					"kind": 4194304,
@@ -266,13 +283,14 @@
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 182,
-							"character": 12
+							"character": 12,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L182"
 						}
 					],
-					"target": 165
+					"target": 167
 				},
 				{
-					"id": 220,
+					"id": 222,
 					"name": "TaskStatus",
 					"variant": "reference",
 					"kind": 4194304,
@@ -281,18 +299,20 @@
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 7,
-							"character": 12
+							"character": 12,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L7"
 						},
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 44,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L44"
 						}
 					],
-					"target": 121
+					"target": 123
 				},
 				{
-					"id": 223,
+					"id": 225,
 					"name": "Uffgabe",
 					"variant": "reference",
 					"kind": 4194304,
@@ -301,13 +321,14 @@
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 160,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L160"
 						}
 					],
-					"target": 155
+					"target": 157
 				},
 				{
-					"id": 225,
+					"id": 227,
 					"name": "UffgabeFaehler",
 					"variant": "reference",
 					"kind": 4194304,
@@ -316,13 +337,14 @@
 						{
 							"fileName": "src/sample-api/taschg-maenaedscha.ts",
 							"line": 6,
-							"character": 13
+							"character": 13,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L6"
 						}
 					],
 					"target": 7
 				},
 				{
-					"id": 226,
+					"id": 228,
 					"name": "UffgabeWechFaehler",
 					"variant": "reference",
 					"kind": 4194304,
@@ -331,10 +353,11 @@
 						{
 							"fileName": "src/sample-api/taschg-maenaedscha.ts",
 							"line": 21,
-							"character": 13
+							"character": 13,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L21"
 						}
 					],
-					"target": 24
+					"target": 25
 				}
 			],
 			"documents": [
@@ -362,7 +385,7 @@
 							"kind": "inline-tag",
 							"tag": "@link",
 							"text": " Kerle",
-							"target": 139
+							"target": 141
 						},
 						{
 							"kind": "text",
@@ -432,7 +455,7 @@
 									"kind": "inline-tag",
 									"tag": "@link",
 									"text": " Uffgabe",
-									"target": 155
+									"target": 157
 								},
 								{
 									"kind": "text",
@@ -506,7 +529,7 @@
 									"kind": "inline-tag",
 									"tag": "@link",
 									"text": " taschg-maenaedscha!TaschgInEcht",
-									"target": 42
+									"target": 44
 								},
 								{
 									"kind": "text",
@@ -572,7 +595,7 @@
 									"kind": "inline-tag",
 									"tag": "@link",
 									"text": " taschg-maenaedscha!TaschgMaenaedscha",
-									"target": 87
+									"target": 89
 								},
 								{
 									"kind": "text",
@@ -646,7 +669,7 @@
 									"kind": "inline-tag",
 									"tag": "@link",
 									"text": " Kerle",
-									"target": 139
+									"target": 141
 								},
 								{
 									"kind": "text",
@@ -794,7 +817,7 @@
 									"kind": "inline-tag",
 									"tag": "@link",
 									"text": "the user",
-									"target": 139
+									"target": 141
 								},
 								{
 									"kind": "text",
@@ -811,23 +834,23 @@
 			],
 			"childrenIncludingDocuments": [
 				2,
+				238,
+				233,
 				236,
+				237,
+				224,
+				235,
+				223,
+				232,
 				231,
 				234,
-				235,
-				222,
-				233,
-				221,
-				230,
 				229,
-				232,
-				227,
-				228,
-				224,
-				220,
-				223,
+				230,
+				226,
+				222,
 				225,
-				226
+				227,
+				228
 			],
 			"groups": [
 				{
@@ -839,23 +862,23 @@
 				{
 					"title": "References",
 					"children": [
+						238,
+						233,
 						236,
+						237,
+						224,
+						235,
+						223,
+						232,
 						231,
 						234,
-						235,
-						222,
-						233,
-						221,
-						230,
 						229,
-						232,
-						227,
-						228,
-						224,
-						220,
-						223,
+						230,
+						226,
+						222,
 						225,
-						226
+						227,
+						228
 					]
 				}
 			],
@@ -869,23 +892,23 @@
 				{
 					"title": "Other",
 					"children": [
+						238,
+						233,
 						236,
+						237,
+						224,
+						235,
+						223,
+						232,
 						231,
 						234,
-						235,
-						222,
-						233,
-						221,
-						230,
 						229,
-						232,
-						227,
-						228,
-						224,
-						220,
-						223,
+						230,
+						226,
+						222,
 						225,
-						226
+						227,
+						228
 					]
 				}
 			],
@@ -893,7 +916,8 @@
 				{
 					"fileName": "src/sample-api/index.ts",
 					"line": 1,
-					"character": 0
+					"character": 0,
+					"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/index.ts#L1"
 				}
 			]
 		},
@@ -905,7 +929,7 @@
 			"flags": {},
 			"children": [
 				{
-					"id": 42,
+					"id": 44,
 					"name": "TaschgInEcht",
 					"variant": "declaration",
 					"kind": 128,
@@ -920,7 +944,7 @@
 					},
 					"children": [
 						{
-							"id": 43,
+							"id": 45,
 							"name": "constructor",
 							"variant": "declaration",
 							"kind": 512,
@@ -929,12 +953,13 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 68,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L68"
 								}
 							],
 							"signatures": [
 								{
-									"id": 44,
+									"id": 46,
 									"name": "TaschgInEcht",
 									"variant": "signature",
 									"kind": 16384,
@@ -951,12 +976,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 68,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L68"
 										}
 									],
 									"typeParameters": [
 										{
-											"id": 45,
+											"id": 47,
 											"name": "T",
 											"variant": "typeParam",
 											"kind": 131072,
@@ -969,7 +995,7 @@
 									],
 									"parameters": [
 										{
-											"id": 46,
+											"id": 48,
 											"name": "task",
 											"variant": "param",
 											"kind": 32768,
@@ -995,19 +1021,19 @@
 														"typeArguments": [
 															{
 																"type": "reference",
-																"target": 155,
+																"target": 157,
 																"typeArguments": [
 																	{
 																		"type": "reference",
-																		"target": 45,
+																		"target": 47,
 																		"name": "T",
-																		"package": "mcp-typescribe",
+																		"package": "@iflow-mcp/mcp-typescribe",
 																		"qualifiedName": "TaschgInEcht.T",
 																		"refersToTypeParameter": true
 																	}
 																],
 																"name": "Uffgabe",
-																"package": "mcp-typescribe"
+																"package": "@iflow-mcp/mcp-typescribe"
 															},
 															{
 																"type": "literal",
@@ -1020,14 +1046,14 @@
 													{
 														"type": "reflection",
 														"declaration": {
-															"id": 47,
+															"id": 49,
 															"name": "__type",
 															"variant": "declaration",
 															"kind": 65536,
 															"flags": {},
 															"children": [
 																{
-																	"id": 48,
+																	"id": 50,
 																	"name": "status",
 																	"variant": "declaration",
 																	"kind": 1024,
@@ -1038,14 +1064,15 @@
 																		{
 																			"fileName": "src/sample-api/taschg-maenaedscha.ts",
 																			"line": 68,
-																			"character": 51
+																			"character": 51,
+																			"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L68"
 																		}
 																	],
 																	"type": {
 																		"type": "reference",
-																		"target": 121,
+																		"target": 123,
 																		"name": "TaskStatus",
-																		"package": "mcp-typescribe"
+																		"package": "@iflow-mcp/mcp-typescribe"
 																	}
 																}
 															],
@@ -1053,7 +1080,7 @@
 																{
 																	"title": "Properties",
 																	"children": [
-																		48
+																		50
 																	]
 																}
 															],
@@ -1061,7 +1088,8 @@
 																{
 																	"fileName": "src/sample-api/taschg-maenaedscha.ts",
 																	"line": 68,
-																	"character": 49
+																	"character": 49,
+																	"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L68"
 																}
 															]
 														}
@@ -1072,25 +1100,25 @@
 									],
 									"type": {
 										"type": "reference",
-										"target": 42,
+										"target": 44,
 										"typeArguments": [
 											{
 												"type": "reference",
-												"target": 45,
+												"target": 47,
 												"name": "T",
-												"package": "mcp-typescribe",
+												"package": "@iflow-mcp/mcp-typescribe",
 												"qualifiedName": "TaschgInEcht.T",
 												"refersToTypeParameter": true
 											}
 										],
 										"name": "TaschgInEcht",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								}
 							]
 						},
 						{
-							"id": 54,
+							"id": 56,
 							"name": "assignee",
 							"variant": "declaration",
 							"kind": 1024,
@@ -1109,23 +1137,24 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 51,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L51"
 								}
 							],
 							"type": {
 								"type": "reference",
-								"target": 139,
+								"target": 141,
 								"name": "Kerle",
-								"package": "mcp-typescribe"
+								"package": "@iflow-mcp/mcp-typescribe"
 							},
 							"implementationOf": {
 								"type": "reference",
-								"target": 161,
+								"target": 163,
 								"name": "Uffgabe.assignee"
 							}
 						},
 						{
-							"id": 57,
+							"id": 59,
 							"name": "createdAt",
 							"variant": "declaration",
 							"kind": 1024,
@@ -1144,7 +1173,8 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 57,
-									"character": 11
+									"character": 11,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L57"
 								}
 							],
 							"type": {
@@ -1159,7 +1189,7 @@
 							}
 						},
 						{
-							"id": 56,
+							"id": 58,
 							"name": "data",
 							"variant": "declaration",
 							"kind": 1024,
@@ -1178,25 +1208,26 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 55,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L55"
 								}
 							],
 							"type": {
 								"type": "reference",
-								"target": 45,
+								"target": 47,
 								"name": "T",
-								"package": "mcp-typescribe",
+								"package": "@iflow-mcp/mcp-typescribe",
 								"qualifiedName": "TaschgInEcht.T",
 								"refersToTypeParameter": true
 							},
 							"implementationOf": {
 								"type": "reference",
-								"target": 163,
+								"target": 165,
 								"name": "Uffgabe.data"
 							}
 						},
 						{
-							"id": 50,
+							"id": 52,
 							"name": "do_Tittel",
 							"variant": "declaration",
 							"kind": 1024,
@@ -1213,7 +1244,8 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 43,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L43"
 								}
 							],
 							"type": {
@@ -1222,12 +1254,12 @@
 							},
 							"implementationOf": {
 								"type": "reference",
-								"target": 157,
+								"target": 159,
 								"name": "Uffgabe.do_Tittel"
 							}
 						},
 						{
-							"id": 55,
+							"id": 57,
 							"name": "dueDate",
 							"variant": "declaration",
 							"kind": 1024,
@@ -1246,7 +1278,8 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 53,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L53"
 								}
 							],
 							"type": {
@@ -1261,12 +1294,12 @@
 							},
 							"implementationOf": {
 								"type": "reference",
-								"target": 162,
+								"target": 164,
 								"name": "Uffgabe.dueDate"
 							}
 						},
 						{
-							"id": 49,
+							"id": 51,
 							"name": "id",
 							"variant": "declaration",
 							"kind": 1024,
@@ -1283,7 +1316,8 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 41,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L41"
 								}
 							],
 							"type": {
@@ -1292,12 +1326,12 @@
 							},
 							"implementationOf": {
 								"type": "reference",
-								"target": 156,
+								"target": 158,
 								"name": "Uffgabe.id"
 							}
 						},
 						{
-							"id": 53,
+							"id": 55,
 							"name": "priority",
 							"variant": "declaration",
 							"kind": 1024,
@@ -1314,23 +1348,24 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 49,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L49"
 								}
 							],
 							"type": {
 								"type": "reference",
-								"target": 130,
+								"target": 132,
 								"name": "Priority",
-								"package": "mcp-typescribe"
+								"package": "@iflow-mcp/mcp-typescribe"
 							},
 							"implementationOf": {
 								"type": "reference",
-								"target": 160,
+								"target": 162,
 								"name": "Uffgabe.priority"
 							}
 						},
 						{
-							"id": 52,
+							"id": 54,
 							"name": "status",
 							"variant": "declaration",
 							"kind": 1024,
@@ -1347,23 +1382,24 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 47,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L47"
 								}
 							],
 							"type": {
 								"type": "reference",
-								"target": 121,
+								"target": 123,
 								"name": "TaskStatus",
-								"package": "mcp-typescribe"
+								"package": "@iflow-mcp/mcp-typescribe"
 							},
 							"implementationOf": {
 								"type": "reference",
-								"target": 159,
+								"target": 161,
 								"name": "Uffgabe.status"
 							}
 						},
 						{
-							"id": 51,
+							"id": 53,
 							"name": "umWosGoots",
 							"variant": "declaration",
 							"kind": 1024,
@@ -1380,7 +1416,8 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 45,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L45"
 								}
 							],
 							"type": {
@@ -1389,12 +1426,12 @@
 							},
 							"implementationOf": {
 								"type": "reference",
-								"target": 158,
+								"target": 160,
 								"name": "Uffgabe.umWosGoots"
 							}
 						},
 						{
-							"id": 58,
+							"id": 60,
 							"name": "updatedAt",
 							"variant": "declaration",
 							"kind": 1024,
@@ -1411,7 +1448,8 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 59,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L59"
 								}
 							],
 							"type": {
@@ -1426,7 +1464,7 @@
 							}
 						},
 						{
-							"id": 74,
+							"id": 76,
 							"name": "delegiera",
 							"variant": "declaration",
 							"kind": 2048,
@@ -1435,12 +1473,13 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 136,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L136"
 								}
 							],
 							"signatures": [
 								{
-									"id": 75,
+									"id": 77,
 									"name": "delegiera",
 									"variant": "signature",
 									"kind": 4096,
@@ -1468,12 +1507,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 136,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L136"
 										}
 									],
 									"parameters": [
 										{
-											"id": 76,
+											"id": 78,
 											"name": "user",
 											"variant": "param",
 											"kind": 32768,
@@ -1488,9 +1528,9 @@
 											},
 											"type": {
 												"type": "reference",
-												"target": 139,
+												"target": 141,
 												"name": "Kerle",
-												"package": "mcp-typescribe"
+												"package": "@iflow-mcp/mcp-typescribe"
 											}
 										}
 									],
@@ -1502,7 +1542,7 @@
 							]
 						},
 						{
-							"id": 63,
+							"id": 65,
 							"name": "korrigiera",
 							"variant": "declaration",
 							"kind": 2048,
@@ -1511,12 +1551,13 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 88,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L88"
 								}
 							],
 							"signatures": [
 								{
-									"id": 64,
+									"id": 66,
 									"name": "korrigiera",
 									"variant": "signature",
 									"kind": 4096,
@@ -1544,12 +1585,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 88,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L88"
 										}
 									],
 									"parameters": [
 										{
-											"id": 65,
+											"id": 67,
 											"name": "status",
 											"variant": "param",
 											"kind": 32768,
@@ -1564,9 +1606,9 @@
 											},
 											"type": {
 												"type": "reference",
-												"target": 121,
+												"target": 123,
 												"name": "TaskStatus",
-												"package": "mcp-typescribe"
+												"package": "@iflow-mcp/mcp-typescribe"
 											}
 										}
 									],
@@ -1578,7 +1620,7 @@
 							]
 						},
 						{
-							"id": 82,
+							"id": 84,
 							"name": "ojeZuSpaet",
 							"variant": "declaration",
 							"kind": 2048,
@@ -1587,12 +1629,13 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 156,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L156"
 								}
 							],
 							"signatures": [
 								{
-									"id": 83,
+									"id": 85,
 									"name": "ojeZuSpaet",
 									"variant": "signature",
 									"kind": 4096,
@@ -1620,7 +1663,8 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 156,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L156"
 										}
 									],
 									"type": {
@@ -1631,7 +1675,7 @@
 							]
 						},
 						{
-							"id": 84,
+							"id": 86,
 							"name": "toString",
 							"variant": "declaration",
 							"kind": 2048,
@@ -1640,12 +1684,13 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 167,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L167"
 								}
 							],
 							"signatures": [
 								{
-									"id": 85,
+									"id": 87,
 									"name": "toString",
 									"variant": "signature",
 									"kind": 4096,
@@ -1673,7 +1718,8 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 167,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L167"
 										}
 									],
 									"type": {
@@ -1684,7 +1730,7 @@
 							]
 						},
 						{
-							"id": 66,
+							"id": 68,
 							"name": "ueberladeNeueWerte",
 							"variant": "declaration",
 							"kind": 2048,
@@ -1693,27 +1739,31 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 104,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L104"
 								},
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 111,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L111"
 								},
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 119,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L119"
 								},
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 120,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L120"
 								}
 							],
 							"signatures": [
 								{
-									"id": 67,
+									"id": 69,
 									"name": "ueberladeNeueWerte",
 									"variant": "signature",
 									"kind": 4096,
@@ -1741,12 +1791,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 104,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L104"
 										}
 									],
 									"parameters": [
 										{
-											"id": 68,
+											"id": 70,
 											"name": "status",
 											"variant": "param",
 											"kind": 32768,
@@ -1761,9 +1812,9 @@
 											},
 											"type": {
 												"type": "reference",
-												"target": 121,
+												"target": 123,
 												"name": "TaskStatus",
-												"package": "mcp-typescribe"
+												"package": "@iflow-mcp/mcp-typescribe"
 											}
 										}
 									],
@@ -1773,7 +1824,7 @@
 									}
 								},
 								{
-									"id": 69,
+									"id": 71,
 									"name": "ueberladeNeueWerte",
 									"variant": "signature",
 									"kind": 4096,
@@ -1801,12 +1852,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 111,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L111"
 										}
 									],
 									"parameters": [
 										{
-											"id": 70,
+											"id": 72,
 											"name": "data",
 											"variant": "param",
 											"kind": 32768,
@@ -1821,9 +1873,9 @@
 											},
 											"type": {
 												"type": "reference",
-												"target": 45,
+												"target": 47,
 												"name": "T",
-												"package": "mcp-typescribe",
+												"package": "@iflow-mcp/mcp-typescribe",
 												"qualifiedName": "TaschgInEcht.T",
 												"refersToTypeParameter": true
 											}
@@ -1835,7 +1887,7 @@
 									}
 								},
 								{
-									"id": 71,
+									"id": 73,
 									"name": "ueberladeNeueWerte",
 									"variant": "signature",
 									"kind": 4096,
@@ -1863,12 +1915,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 119,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L119"
 										}
 									],
 									"parameters": [
 										{
-											"id": 72,
+											"id": 74,
 											"name": "status",
 											"variant": "param",
 											"kind": 32768,
@@ -1883,13 +1936,13 @@
 											},
 											"type": {
 												"type": "reference",
-												"target": 121,
+												"target": 123,
 												"name": "TaskStatus",
-												"package": "mcp-typescribe"
+												"package": "@iflow-mcp/mcp-typescribe"
 											}
 										},
 										{
-											"id": 73,
+											"id": 75,
 											"name": "data",
 											"variant": "param",
 											"kind": 32768,
@@ -1904,9 +1957,9 @@
 											},
 											"type": {
 												"type": "reference",
-												"target": 45,
+												"target": 47,
 												"name": "T",
-												"package": "mcp-typescribe",
+												"package": "@iflow-mcp/mcp-typescribe",
 												"qualifiedName": "TaschgInEcht.T",
 												"refersToTypeParameter": true
 											}
@@ -1920,7 +1973,7 @@
 							]
 						},
 						{
-							"id": 77,
+							"id": 79,
 							"name": "wasWarDavor",
 							"variant": "declaration",
 							"kind": 2048,
@@ -1929,12 +1982,13 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 147,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L147"
 								}
 							],
 							"signatures": [
 								{
-									"id": 78,
+									"id": 80,
 									"name": "wasWarDavor",
 									"variant": "signature",
 									"kind": 4096,
@@ -1962,7 +2016,8 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 147,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L147"
 										}
 									],
 									"type": {
@@ -1973,14 +2028,14 @@
 											"elementType": {
 												"type": "reflection",
 												"declaration": {
-													"id": 79,
+													"id": 81,
 													"name": "__type",
 													"variant": "declaration",
 													"kind": 65536,
 													"flags": {},
 													"children": [
 														{
-															"id": 80,
+															"id": 82,
 															"name": "status",
 															"variant": "declaration",
 															"kind": 1024,
@@ -1989,18 +2044,19 @@
 																{
 																	"fileName": "src/sample-api/taschg-maenaedscha.ts",
 																	"line": 147,
-																	"character": 33
+																	"character": 33,
+																	"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L147"
 																}
 															],
 															"type": {
 																"type": "reference",
-																"target": 121,
+																"target": 123,
 																"name": "TaskStatus",
-																"package": "mcp-typescribe"
+																"package": "@iflow-mcp/mcp-typescribe"
 															}
 														},
 														{
-															"id": 81,
+															"id": 83,
 															"name": "timestamp",
 															"variant": "declaration",
 															"kind": 1024,
@@ -2009,7 +2065,8 @@
 																{
 																	"fileName": "src/sample-api/taschg-maenaedscha.ts",
 																	"line": 147,
-																	"character": 53
+																	"character": 53,
+																	"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L147"
 																}
 															],
 															"type": {
@@ -2028,8 +2085,8 @@
 														{
 															"title": "Properties",
 															"children": [
-																80,
-																81
+																82,
+																83
 															]
 														}
 													],
@@ -2037,7 +2094,8 @@
 														{
 															"fileName": "src/sample-api/taschg-maenaedscha.ts",
 															"line": 147,
-															"character": 31
+															"character": 31,
+															"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L147"
 														}
 													]
 												}
@@ -2052,33 +2110,33 @@
 						{
 							"title": "Constructors",
 							"children": [
-								43
+								45
 							]
 						},
 						{
 							"title": "Properties",
 							"children": [
-								54,
-								57,
 								56,
-								50,
-								55,
-								49,
-								53,
+								59,
+								58,
 								52,
+								57,
 								51,
-								58
+								55,
+								54,
+								53,
+								60
 							]
 						},
 						{
 							"title": "Methods",
 							"children": [
-								74,
-								63,
-								82,
+								76,
+								65,
 								84,
-								66,
-								77
+								86,
+								68,
+								79
 							]
 						}
 					],
@@ -2086,12 +2144,13 @@
 						{
 							"fileName": "src/sample-api/taschg-maenaedscha.ts",
 							"line": 39,
-							"character": 13
+							"character": 13,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L39"
 						}
 					],
 					"typeParameters": [
 						{
-							"id": 86,
+							"id": 88,
 							"name": "T",
 							"variant": "typeParam",
 							"kind": 131072,
@@ -2113,24 +2172,24 @@
 					"implementedTypes": [
 						{
 							"type": "reference",
-							"target": 155,
+							"target": 157,
 							"typeArguments": [
 								{
 									"type": "reference",
-									"target": 45,
+									"target": 47,
 									"name": "T",
-									"package": "mcp-typescribe",
+									"package": "@iflow-mcp/mcp-typescribe",
 									"qualifiedName": "TaschgInEcht.T",
 									"refersToTypeParameter": true
 								}
 							],
 							"name": "Uffgabe",
-							"package": "mcp-typescribe"
+							"package": "@iflow-mcp/mcp-typescribe"
 						}
 					]
 				},
 				{
-					"id": 87,
+					"id": 89,
 					"name": "TaschgMaenaedscha",
 					"variant": "declaration",
 					"kind": 128,
@@ -2145,7 +2204,7 @@
 					},
 					"children": [
 						{
-							"id": 88,
+							"id": 90,
 							"name": "constructor",
 							"variant": "declaration",
 							"kind": 512,
@@ -2154,27 +2213,31 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 185,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L185"
 								},
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 189,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L189"
 								},
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 193,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L193"
 								},
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 194,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L194"
 								}
 							],
 							"signatures": [
 								{
-									"id": 89,
+									"id": 91,
 									"name": "TaschgMaenaedscha",
 									"variant": "signature",
 									"kind": 16384,
@@ -2191,12 +2254,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 185,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L185"
 										}
 									],
 									"typeParameters": [
 										{
-											"id": 90,
+											"id": 92,
 											"name": "T",
 											"variant": "typeParam",
 											"kind": 131072,
@@ -2209,23 +2273,23 @@
 									],
 									"type": {
 										"type": "reference",
-										"target": 87,
+										"target": 89,
 										"typeArguments": [
 											{
 												"type": "reference",
-												"target": 90,
+												"target": 92,
 												"name": "T",
-												"package": "mcp-typescribe",
+												"package": "@iflow-mcp/mcp-typescribe",
 												"qualifiedName": "TaschgMaenaedscha.T",
 												"refersToTypeParameter": true
 											}
 										],
 										"name": "TaschgMaenaedscha",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								},
 								{
-									"id": 91,
+									"id": 93,
 									"name": "TaschgMaenaedscha",
 									"variant": "signature",
 									"kind": 16384,
@@ -2242,12 +2306,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 189,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L189"
 										}
 									],
 									"typeParameters": [
 										{
-											"id": 92,
+											"id": 94,
 											"name": "T",
 											"variant": "typeParam",
 											"kind": 131072,
@@ -2260,7 +2325,7 @@
 									],
 									"parameters": [
 										{
-											"id": 93,
+											"id": 95,
 											"name": "nextId",
 											"variant": "param",
 											"kind": 32768,
@@ -2273,23 +2338,23 @@
 									],
 									"type": {
 										"type": "reference",
-										"target": 87,
+										"target": 89,
 										"typeArguments": [
 											{
 												"type": "reference",
-												"target": 90,
+												"target": 92,
 												"name": "T",
-												"package": "mcp-typescribe",
+												"package": "@iflow-mcp/mcp-typescribe",
 												"qualifiedName": "TaschgMaenaedscha.T",
 												"refersToTypeParameter": true
 											}
 										],
 										"name": "TaschgMaenaedscha",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								},
 								{
-									"id": 94,
+									"id": 96,
 									"name": "TaschgMaenaedscha",
 									"variant": "signature",
 									"kind": 16384,
@@ -2306,12 +2371,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 193,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L193"
 										}
 									],
 									"typeParameters": [
 										{
-											"id": 95,
+											"id": 97,
 											"name": "T",
 											"variant": "typeParam",
 											"kind": 131072,
@@ -2324,7 +2390,7 @@
 									],
 									"parameters": [
 										{
-											"id": 96,
+											"id": 98,
 											"name": "tasks",
 											"variant": "param",
 											"kind": 32768,
@@ -2343,19 +2409,19 @@
 													},
 													{
 														"type": "reference",
-														"target": 42,
+														"target": 44,
 														"typeArguments": [
 															{
 																"type": "reference",
-																"target": 90,
+																"target": 92,
 																"name": "T",
-																"package": "mcp-typescribe",
+																"package": "@iflow-mcp/mcp-typescribe",
 																"qualifiedName": "TaschgMaenaedscha.T",
 																"refersToTypeParameter": true
 															}
 														],
 														"name": "TaschgInEcht",
-														"package": "mcp-typescribe"
+														"package": "@iflow-mcp/mcp-typescribe"
 													}
 												],
 												"name": "Map",
@@ -2365,25 +2431,25 @@
 									],
 									"type": {
 										"type": "reference",
-										"target": 87,
+										"target": 89,
 										"typeArguments": [
 											{
 												"type": "reference",
-												"target": 90,
+												"target": 92,
 												"name": "T",
-												"package": "mcp-typescribe",
+												"package": "@iflow-mcp/mcp-typescribe",
 												"qualifiedName": "TaschgMaenaedscha.T",
 												"refersToTypeParameter": true
 											}
 										],
 										"name": "TaschgMaenaedscha",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								}
 							]
 						},
 						{
-							"id": 99,
+							"id": 101,
 							"name": "bauWatt",
 							"variant": "declaration",
 							"kind": 2048,
@@ -2392,12 +2458,13 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 223,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L223"
 								}
 							],
 							"signatures": [
 								{
-									"id": 100,
+									"id": 102,
 									"name": "bauWatt",
 									"variant": "signature",
 									"kind": 4096,
@@ -2434,12 +2501,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 223,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L223"
 										}
 									],
 									"parameters": [
 										{
-											"id": 101,
+											"id": 103,
 											"name": "title",
 											"variant": "param",
 											"kind": 32768,
@@ -2458,7 +2526,7 @@
 											}
 										},
 										{
-											"id": 102,
+											"id": 104,
 											"name": "description",
 											"variant": "param",
 											"kind": 32768,
@@ -2477,7 +2545,7 @@
 											}
 										},
 										{
-											"id": 103,
+											"id": 105,
 											"name": "priority",
 											"variant": "param",
 											"kind": 32768,
@@ -2492,13 +2560,13 @@
 											},
 											"type": {
 												"type": "reference",
-												"target": 130,
+												"target": 132,
 												"name": "Priority",
-												"package": "mcp-typescribe"
+												"package": "@iflow-mcp/mcp-typescribe"
 											}
 										},
 										{
-											"id": 104,
+											"id": 106,
 											"name": "options",
 											"variant": "param",
 											"kind": 32768,
@@ -2515,33 +2583,33 @@
 											},
 											"type": {
 												"type": "reference",
-												"target": 165,
+												"target": 167,
 												"name": "TaskOptions",
-												"package": "mcp-typescribe"
+												"package": "@iflow-mcp/mcp-typescribe"
 											}
 										}
 									],
 									"type": {
 										"type": "reference",
-										"target": 42,
+										"target": 44,
 										"typeArguments": [
 											{
 												"type": "reference",
-												"target": 90,
+												"target": 92,
 												"name": "T",
-												"package": "mcp-typescribe",
+												"package": "@iflow-mcp/mcp-typescribe",
 												"qualifiedName": "TaschgMaenaedscha.T",
 												"refersToTypeParameter": true
 											}
 										],
 										"name": "TaschgInEcht",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								}
 							]
 						},
 						{
-							"id": 113,
+							"id": 115,
 							"name": "holsFuerEnKerle",
 							"variant": "declaration",
 							"kind": 2048,
@@ -2550,12 +2618,13 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 283,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L283"
 								}
 							],
 							"signatures": [
 								{
-									"id": 114,
+									"id": 116,
 									"name": "holsFuerEnKerle",
 									"variant": "signature",
 									"kind": 4096,
@@ -2583,12 +2652,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 283,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L283"
 										}
 									],
 									"parameters": [
 										{
-											"id": 115,
+											"id": 117,
 											"name": "userId",
 											"variant": "param",
 											"kind": 32768,
@@ -2611,26 +2681,26 @@
 										"type": "array",
 										"elementType": {
 											"type": "reference",
-											"target": 42,
+											"target": 44,
 											"typeArguments": [
 												{
 													"type": "reference",
-													"target": 90,
+													"target": 92,
 													"name": "T",
-													"package": "mcp-typescribe",
+													"package": "@iflow-mcp/mcp-typescribe",
 													"qualifiedName": "TaschgMaenaedscha.T",
 													"refersToTypeParameter": true
 												}
 											],
 											"name": "TaschgInEcht",
-											"package": "mcp-typescribe"
+											"package": "@iflow-mcp/mcp-typescribe"
 										}
 									}
 								}
 							]
 						},
 						{
-							"id": 110,
+							"id": 112,
 							"name": "holsMir",
 							"variant": "declaration",
 							"kind": 2048,
@@ -2639,12 +2709,13 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 273,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L273"
 								}
 							],
 							"signatures": [
 								{
-									"id": 111,
+									"id": 113,
 									"name": "holsMir",
 									"variant": "signature",
 									"kind": 4096,
@@ -2672,12 +2743,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 273,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L273"
 										}
 									],
 									"parameters": [
 										{
-											"id": 112,
+											"id": 114,
 											"name": "status",
 											"variant": "param",
 											"kind": 32768,
@@ -2692,9 +2764,9 @@
 											},
 											"type": {
 												"type": "reference",
-												"target": 121,
+												"target": 123,
 												"name": "TaskStatus",
-												"package": "mcp-typescribe"
+												"package": "@iflow-mcp/mcp-typescribe"
 											}
 										}
 									],
@@ -2702,26 +2774,26 @@
 										"type": "array",
 										"elementType": {
 											"type": "reference",
-											"target": 42,
+											"target": 44,
 											"typeArguments": [
 												{
 													"type": "reference",
-													"target": 90,
+													"target": 92,
 													"name": "T",
-													"package": "mcp-typescribe",
+													"package": "@iflow-mcp/mcp-typescribe",
 													"qualifiedName": "TaschgMaenaedscha.T",
 													"refersToTypeParameter": true
 												}
 											],
 											"name": "TaschgInEcht",
-											"package": "mcp-typescribe"
+											"package": "@iflow-mcp/mcp-typescribe"
 										}
 									}
 								}
 							]
 						},
 						{
-							"id": 108,
+							"id": 110,
 							"name": "iWillAelles",
 							"variant": "declaration",
 							"kind": 2048,
@@ -2730,12 +2802,13 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 263,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L263"
 								}
 							],
 							"signatures": [
 								{
-									"id": 109,
+									"id": 111,
 									"name": "iWillAelles",
 									"variant": "signature",
 									"kind": 4096,
@@ -2763,33 +2836,34 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 263,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L263"
 										}
 									],
 									"type": {
 										"type": "array",
 										"elementType": {
 											"type": "reference",
-											"target": 42,
+											"target": 44,
 											"typeArguments": [
 												{
 													"type": "reference",
-													"target": 90,
+													"target": 92,
 													"name": "T",
-													"package": "mcp-typescribe",
+													"package": "@iflow-mcp/mcp-typescribe",
 													"qualifiedName": "TaschgMaenaedscha.T",
 													"refersToTypeParameter": true
 												}
 											],
 											"name": "TaschgInEcht",
-											"package": "mcp-typescribe"
+											"package": "@iflow-mcp/mcp-typescribe"
 										}
 									}
 								}
 							]
 						},
 						{
-							"id": 105,
+							"id": 107,
 							"name": "suchs",
 							"variant": "declaration",
 							"kind": 2048,
@@ -2798,12 +2872,13 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 250,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L250"
 								}
 							],
 							"signatures": [
 								{
-									"id": 106,
+									"id": 108,
 									"name": "suchs",
 									"variant": "signature",
 									"kind": 4096,
@@ -2840,12 +2915,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 250,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L250"
 										}
 									],
 									"parameters": [
 										{
-											"id": 107,
+											"id": 109,
 											"name": "id",
 											"variant": "param",
 											"kind": 32768,
@@ -2866,25 +2942,25 @@
 									],
 									"type": {
 										"type": "reference",
-										"target": 42,
+										"target": 44,
 										"typeArguments": [
 											{
 												"type": "reference",
-												"target": 90,
+												"target": 92,
 												"name": "T",
-												"package": "mcp-typescribe",
+												"package": "@iflow-mcp/mcp-typescribe",
 												"qualifiedName": "TaschgMaenaedscha.T",
 												"refersToTypeParameter": true
 											}
 										],
 										"name": "TaschgInEcht",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								}
 							]
 						},
 						{
-							"id": 116,
+							"id": 118,
 							"name": "wechDamit",
 							"variant": "declaration",
 							"kind": 2048,
@@ -2893,12 +2969,13 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 293,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L293"
 								}
 							],
 							"signatures": [
 								{
-									"id": 117,
+									"id": 119,
 									"name": "wechDamit",
 									"variant": "signature",
 									"kind": 4096,
@@ -2926,12 +3003,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 293,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L293"
 										}
 									],
 									"parameters": [
 										{
-											"id": 118,
+											"id": 120,
 											"name": "id",
 											"variant": "param",
 											"kind": 32768,
@@ -2962,18 +3040,18 @@
 						{
 							"title": "Constructors",
 							"children": [
-								88
+								90
 							]
 						},
 						{
 							"title": "Methods",
 							"children": [
-								99,
-								113,
+								101,
+								115,
+								112,
 								110,
-								108,
-								105,
-								116
+								107,
+								118
 							]
 						}
 					],
@@ -2981,12 +3059,13 @@
 						{
 							"fileName": "src/sample-api/taschg-maenaedscha.ts",
 							"line": 178,
-							"character": 13
+							"character": 13,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L178"
 						}
 					],
 					"typeParameters": [
 						{
-							"id": 119,
+							"id": 121,
 							"name": "T",
 							"variant": "typeParam",
 							"kind": 131072,
@@ -3031,7 +3110,8 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 12,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L12"
 								}
 							],
 							"signatures": [
@@ -3053,7 +3133,8 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 12,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L12"
 										}
 									],
 									"parameters": [
@@ -3081,7 +3162,7 @@
 										"type": "reference",
 										"target": 7,
 										"name": "UffgabeFaehler",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									},
 									"overwrites": {
 										"type": "reference",
@@ -3094,6 +3175,33 @@
 								"type": "reference",
 								"target": -1,
 								"name": "Error.constructor"
+							}
+						},
+						{
+							"id": 24,
+							"name": "cause",
+							"variant": "declaration",
+							"kind": 1024,
+							"flags": {
+								"isExternal": true,
+								"isOptional": true,
+								"isInherited": true
+							},
+							"sources": [
+								{
+									"fileName": "node_modules/typescript/lib/lib.es2022.error.d.ts",
+									"line": 26,
+									"character": 4
+								}
+							],
+							"type": {
+								"type": "intrinsic",
+								"name": "unknown"
+							},
+							"inheritedFrom": {
+								"type": "reference",
+								"target": -1,
+								"name": "Error.cause"
 							}
 						},
 						{
@@ -3435,6 +3543,7 @@
 						{
 							"title": "Properties",
 							"children": [
+								24,
 								22,
 								21,
 								23,
@@ -3453,7 +3562,8 @@
 						{
 							"fileName": "src/sample-api/taschg-maenaedscha.ts",
 							"line": 6,
-							"character": 13
+							"character": 13,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L6"
 						}
 					],
 					"extendedTypes": [
@@ -3471,13 +3581,13 @@
 					"extendedBy": [
 						{
 							"type": "reference",
-							"target": 24,
+							"target": 25,
 							"name": "UffgabeWechFaehler"
 						}
 					]
 				},
 				{
-					"id": 24,
+					"id": 25,
 					"name": "UffgabeWechFaehler",
 					"variant": "declaration",
 					"kind": 128,
@@ -3492,7 +3602,7 @@
 					},
 					"children": [
 						{
-							"id": 35,
+							"id": 36,
 							"name": "constructor",
 							"variant": "declaration",
 							"kind": 512,
@@ -3501,12 +3611,13 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 27,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L27"
 								}
 							],
 							"signatures": [
 								{
-									"id": 36,
+									"id": 37,
 									"name": "UffgabeWechFaehler",
 									"variant": "signature",
 									"kind": 16384,
@@ -3523,12 +3634,13 @@
 										{
 											"fileName": "src/sample-api/taschg-maenaedscha.ts",
 											"line": 27,
-											"character": 2
+											"character": 2,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L27"
 										}
 									],
 									"parameters": [
 										{
-											"id": 37,
+											"id": 38,
 											"name": "taskId",
 											"variant": "param",
 											"kind": 32768,
@@ -3549,9 +3661,9 @@
 									],
 									"type": {
 										"type": "reference",
-										"target": 24,
+										"target": 25,
 										"name": "UffgabeWechFaehler",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									},
 									"overwrites": {
 										"type": "reference",
@@ -3567,7 +3679,34 @@
 							}
 						},
 						{
-							"id": 40,
+							"id": 43,
+							"name": "cause",
+							"variant": "declaration",
+							"kind": 1024,
+							"flags": {
+								"isExternal": true,
+								"isOptional": true,
+								"isInherited": true
+							},
+							"sources": [
+								{
+									"fileName": "node_modules/typescript/lib/lib.es2022.error.d.ts",
+									"line": 26,
+									"character": 4
+								}
+							],
+							"type": {
+								"type": "intrinsic",
+								"name": "unknown"
+							},
+							"inheritedFrom": {
+								"type": "reference",
+								"target": 24,
+								"name": "UffgabeFaehler.cause"
+							}
+						},
+						{
+							"id": 41,
 							"name": "message",
 							"variant": "declaration",
 							"kind": 1024,
@@ -3593,7 +3732,7 @@
 							}
 						},
 						{
-							"id": 39,
+							"id": 40,
 							"name": "name",
 							"variant": "declaration",
 							"kind": 1024,
@@ -3619,7 +3758,7 @@
 							}
 						},
 						{
-							"id": 41,
+							"id": 42,
 							"name": "stack",
 							"variant": "declaration",
 							"kind": 1024,
@@ -3646,7 +3785,7 @@
 							}
 						},
 						{
-							"id": 38,
+							"id": 39,
 							"name": "taskId",
 							"variant": "declaration",
 							"kind": 1024,
@@ -3665,7 +3804,8 @@
 								{
 									"fileName": "src/sample-api/taschg-maenaedscha.ts",
 									"line": 27,
-									"character": 21
+									"character": 21,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L27"
 								}
 							],
 							"type": {
@@ -3674,7 +3814,7 @@
 							}
 						},
 						{
-							"id": 29,
+							"id": 30,
 							"name": "prepareStackTrace",
 							"variant": "declaration",
 							"kind": 1024,
@@ -3713,7 +3853,7 @@
 							"type": {
 								"type": "reflection",
 								"declaration": {
-									"id": 30,
+									"id": 31,
 									"name": "__type",
 									"variant": "declaration",
 									"kind": 65536,
@@ -3729,7 +3869,7 @@
 									],
 									"signatures": [
 										{
-											"id": 31,
+											"id": 32,
 											"name": "__type",
 											"variant": "signature",
 											"kind": 4096,
@@ -3745,7 +3885,7 @@
 											],
 											"parameters": [
 												{
-													"id": 32,
+													"id": 33,
 													"name": "err",
 													"variant": "param",
 													"kind": 32768,
@@ -3764,7 +3904,7 @@
 													}
 												},
 												{
-													"id": 33,
+													"id": 34,
 													"name": "stackTraces",
 													"variant": "param",
 													"kind": 32768,
@@ -3802,7 +3942,7 @@
 							}
 						},
 						{
-							"id": 34,
+							"id": 35,
 							"name": "stackTraceLimit",
 							"variant": "declaration",
 							"kind": 1024,
@@ -3829,7 +3969,7 @@
 							}
 						},
 						{
-							"id": 25,
+							"id": 26,
 							"name": "captureStackTrace",
 							"variant": "declaration",
 							"kind": 2048,
@@ -3847,7 +3987,7 @@
 							],
 							"signatures": [
 								{
-									"id": 26,
+									"id": 27,
 									"name": "captureStackTrace",
 									"variant": "signature",
 									"kind": 4096,
@@ -3872,7 +4012,7 @@
 									],
 									"parameters": [
 										{
-											"id": 27,
+											"id": 28,
 											"name": "targetObject",
 											"variant": "param",
 											"kind": 32768,
@@ -3885,7 +4025,7 @@
 											}
 										},
 										{
-											"id": 28,
+											"id": 29,
 											"name": "constructorOpt",
 											"variant": "param",
 											"kind": 32768,
@@ -3927,24 +4067,25 @@
 						{
 							"title": "Constructors",
 							"children": [
-								35
+								36
 							]
 						},
 						{
 							"title": "Properties",
 							"children": [
-								40,
-								39,
+								43,
 								41,
-								38,
-								29,
-								34
+								40,
+								42,
+								39,
+								30,
+								35
 							]
 						},
 						{
 							"title": "Methods",
 							"children": [
-								25
+								26
 							]
 						}
 					],
@@ -3952,7 +4093,8 @@
 						{
 							"fileName": "src/sample-api/taschg-maenaedscha.ts",
 							"line": 21,
-							"character": 13
+							"character": 13,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L21"
 						}
 					],
 					"extendedTypes": [
@@ -3960,7 +4102,7 @@
 							"type": "reference",
 							"target": 7,
 							"name": "UffgabeFaehler",
-							"package": "mcp-typescribe"
+							"package": "@iflow-mcp/mcp-typescribe"
 						}
 					]
 				}
@@ -3969,10 +4111,10 @@
 				{
 					"title": "Classes",
 					"children": [
-						42,
-						87,
+						44,
+						89,
 						7,
-						24
+						25
 					]
 				}
 			],
@@ -3980,19 +4122,20 @@
 				{
 					"fileName": "src/sample-api/taschg-maenaedscha.ts",
 					"line": 1,
-					"character": 0
+					"character": 0,
+					"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/taschg-maenaedscha.ts#L1"
 				}
 			]
 		},
 		{
-			"id": 120,
+			"id": 122,
 			"name": "types",
 			"variant": "declaration",
 			"kind": 2,
 			"flags": {},
 			"children": [
 				{
-					"id": 144,
+					"id": 146,
 					"name": "Kerle",
 					"variant": "declaration",
 					"kind": 4,
@@ -4007,7 +4150,7 @@
 								"kind": "inline-tag",
 								"tag": "@link",
 								"text": "Kerle",
-								"target": 139
+								"target": 141
 							},
 							{
 								"kind": "text",
@@ -4017,7 +4160,7 @@
 					},
 					"children": [
 						{
-							"id": 149,
+							"id": 151,
 							"name": "create",
 							"variant": "declaration",
 							"kind": 64,
@@ -4026,12 +4169,13 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 136,
-									"character": 18
+									"character": 18,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L136"
 								}
 							],
 							"signatures": [
 								{
-									"id": 150,
+									"id": 152,
 									"name": "create",
 									"variant": "signature",
 									"kind": 4096,
@@ -4059,12 +4203,13 @@
 										{
 											"fileName": "src/sample-api/types.ts",
 											"line": 136,
-											"character": 18
+											"character": 18,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L136"
 										}
 									],
 									"parameters": [
 										{
-											"id": 151,
+											"id": 153,
 											"name": "id",
 											"variant": "param",
 											"kind": 32768,
@@ -4075,7 +4220,7 @@
 											}
 										},
 										{
-											"id": 152,
+											"id": 154,
 											"name": "name",
 											"variant": "param",
 											"kind": 32768,
@@ -4086,7 +4231,7 @@
 											}
 										},
 										{
-											"id": 153,
+											"id": 155,
 											"name": "email",
 											"variant": "param",
 											"kind": 32768,
@@ -4097,7 +4242,7 @@
 											}
 										},
 										{
-											"id": 154,
+											"id": 156,
 											"name": "role",
 											"variant": "param",
 											"kind": 32768,
@@ -4110,9 +4255,9 @@
 									],
 									"type": {
 										"type": "reference",
-										"target": 139,
+										"target": 141,
 										"name": "Kerle",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								}
 							]
@@ -4120,7 +4265,7 @@
 					],
 					"documents": [
 						{
-							"id": 145,
+							"id": 147,
 							"name": "External Markdown",
 							"variant": "document",
 							"kind": 8388608,
@@ -4143,7 +4288,7 @@
 									"kind": "inline-tag",
 									"tag": "@link",
 									"text": " Kerle",
-									"target": 144
+									"target": 146
 								},
 								{
 									"kind": "text",
@@ -4174,7 +4319,7 @@
 							},
 							"children": [
 								{
-									"id": 146,
+									"id": 148,
 									"name": "Installation",
 									"variant": "document",
 									"kind": 8388608,
@@ -4199,7 +4344,7 @@
 									}
 								},
 								{
-									"id": 147,
+									"id": 149,
 									"name": "Crazy task management API",
 									"variant": "document",
 									"kind": 8388608,
@@ -4213,7 +4358,7 @@
 											"kind": "inline-tag",
 											"tag": "@link",
 											"text": " Uffgabe",
-											"target": 155
+											"target": 157
 										},
 										{
 											"kind": "text",
@@ -4287,7 +4432,7 @@
 											"kind": "inline-tag",
 											"tag": "@link",
 											"text": " taschg-maenaedscha!TaschgInEcht",
-											"target": 42
+											"target": 44
 										},
 										{
 											"kind": "text",
@@ -4353,7 +4498,7 @@
 											"kind": "inline-tag",
 											"tag": "@link",
 											"text": " taschg-maenaedscha!TaschgMaenaedscha",
-											"target": 87
+											"target": 89
 										},
 										{
 											"kind": "text",
@@ -4427,7 +4572,7 @@
 											"kind": "inline-tag",
 											"tag": "@link",
 											"text": " Kerle",
-											"target": 144
+											"target": 146
 										},
 										{
 											"kind": "text",
@@ -4561,7 +4706,7 @@
 									}
 								},
 								{
-									"id": 148,
+									"id": 150,
 									"name": "Testing Links",
 									"variant": "document",
 									"kind": 8388608,
@@ -4575,7 +4720,7 @@
 											"kind": "inline-tag",
 											"tag": "@link",
 											"text": "the user",
-											"target": 144
+											"target": 146
 										},
 										{
 											"kind": "text",
@@ -4591,20 +4736,20 @@
 						}
 					],
 					"childrenIncludingDocuments": [
-						145,
-						149
+						147,
+						151
 					],
 					"groups": [
 						{
 							"title": "Documents",
 							"children": [
-								145
+								147
 							]
 						},
 						{
 							"title": "Functions",
 							"children": [
-								149
+								151
 							]
 						}
 					],
@@ -4612,13 +4757,13 @@
 						{
 							"title": "Guides",
 							"children": [
-								145
+								147
 							]
 						},
 						{
 							"title": "Other",
 							"children": [
-								149
+								151
 							]
 						}
 					],
@@ -4626,17 +4771,19 @@
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 111,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L111"
 						},
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 128,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L128"
 						}
 					]
 				},
 				{
-					"id": 135,
+					"id": 137,
 					"name": "Priority",
 					"variant": "declaration",
 					"kind": 4,
@@ -4651,13 +4798,13 @@
 								"kind": "inline-tag",
 								"tag": "@link",
 								"text": "Priority",
-								"target": 130
+								"target": 132
 							}
 						]
 					},
 					"children": [
 						{
-							"id": 136,
+							"id": 138,
 							"name": "prettyPrintPriority",
 							"variant": "declaration",
 							"kind": 64,
@@ -4666,12 +4813,13 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 80,
-									"character": 18
+									"character": 18,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L80"
 								}
 							],
 							"signatures": [
 								{
-									"id": 137,
+									"id": 139,
 									"name": "prettyPrintPriority",
 									"variant": "signature",
 									"kind": 4096,
@@ -4686,7 +4834,7 @@
 												"kind": "inline-tag",
 												"tag": "@link",
 												"text": "Priority",
-												"target": 130
+												"target": 132
 											},
 											{
 												"kind": "text",
@@ -4709,12 +4857,13 @@
 										{
 											"fileName": "src/sample-api/types.ts",
 											"line": 80,
-											"character": 18
+											"character": 18,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L80"
 										}
 									],
 									"parameters": [
 										{
-											"id": 138,
+											"id": 140,
 											"name": "priority",
 											"variant": "param",
 											"kind": 32768,
@@ -4729,7 +4878,7 @@
 														"kind": "inline-tag",
 														"tag": "@link",
 														"text": "Priority",
-														"target": 130
+														"target": 132
 													},
 													{
 														"kind": "text",
@@ -4739,9 +4888,9 @@
 											},
 											"type": {
 												"type": "reference",
-												"target": 130,
+												"target": 132,
 												"name": "Priority",
-												"package": "mcp-typescribe"
+												"package": "@iflow-mcp/mcp-typescribe"
 											}
 										}
 									],
@@ -4757,7 +4906,7 @@
 						{
 							"title": "Functions",
 							"children": [
-								136
+								138
 							]
 						}
 					],
@@ -4765,24 +4914,26 @@
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 24,
-							"character": 12
+							"character": 12,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L24"
 						},
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 73,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L73"
 						}
 					]
 				},
 				{
-					"id": 126,
+					"id": 128,
 					"name": "TaskStatus",
 					"variant": "declaration",
 					"kind": 4,
 					"flags": {},
 					"children": [
 						{
-							"id": 127,
+							"id": 129,
 							"name": "prettyPrintTaskStatus",
 							"variant": "declaration",
 							"kind": 64,
@@ -4791,12 +4942,13 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 51,
-									"character": 18
+									"character": 18,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L51"
 								}
 							],
 							"signatures": [
 								{
-									"id": 128,
+									"id": 130,
 									"name": "prettyPrintTaskStatus",
 									"variant": "signature",
 									"kind": 4096,
@@ -4811,7 +4963,7 @@
 												"kind": "inline-tag",
 												"tag": "@link",
 												"text": "TaskStatus",
-												"target": 121
+												"target": 123
 											},
 											{
 												"kind": "text",
@@ -4834,12 +4986,13 @@
 										{
 											"fileName": "src/sample-api/types.ts",
 											"line": 51,
-											"character": 18
+											"character": 18,
+											"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L51"
 										}
 									],
 									"parameters": [
 										{
-											"id": 129,
+											"id": 131,
 											"name": "status",
 											"variant": "param",
 											"kind": 32768,
@@ -4854,7 +5007,7 @@
 														"kind": "inline-tag",
 														"tag": "@link",
 														"text": "TaskStatus",
-														"target": 121
+														"target": 123
 													},
 													{
 														"kind": "text",
@@ -4864,9 +5017,9 @@
 											},
 											"type": {
 												"type": "reference",
-												"target": 121,
+												"target": 123,
 												"name": "TaskStatus",
-												"package": "mcp-typescribe"
+												"package": "@iflow-mcp/mcp-typescribe"
 											}
 										}
 									],
@@ -4882,7 +5035,7 @@
 						{
 							"title": "Functions",
 							"children": [
-								127
+								129
 							]
 						}
 					],
@@ -4890,17 +5043,19 @@
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 7,
-							"character": 12
+							"character": 12,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L7"
 						},
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 44,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L44"
 						}
 					]
 				},
 				{
-					"id": 130,
+					"id": 132,
 					"name": "Priority",
 					"variant": "declaration",
 					"kind": 8,
@@ -4915,7 +5070,7 @@
 								"kind": "inline-tag",
 								"tag": "@link",
 								"text": "tasks",
-								"target": 155,
+								"target": 157,
 								"tsLinkText": "tasks"
 							},
 							{
@@ -4937,7 +5092,7 @@
 					},
 					"children": [
 						{
-							"id": 132,
+							"id": 134,
 							"name": "GEHT_SO",
 							"variant": "declaration",
 							"kind": 16,
@@ -4954,7 +5109,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 32,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L32"
 								}
 							],
 							"type": {
@@ -4963,7 +5119,7 @@
 							}
 						},
 						{
-							"id": 133,
+							"id": 135,
 							"name": "SCHNELL",
 							"variant": "declaration",
 							"kind": 16,
@@ -4980,7 +5136,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 36,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L36"
 								}
 							],
 							"type": {
@@ -4989,7 +5146,7 @@
 							}
 						},
 						{
-							"id": 134,
+							"id": 136,
 							"name": "UI_UI_UI",
 							"variant": "declaration",
 							"kind": 16,
@@ -5006,7 +5163,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 40,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L40"
 								}
 							],
 							"type": {
@@ -5015,7 +5173,7 @@
 							}
 						},
 						{
-							"id": 131,
+							"id": 133,
 							"name": "WENIG",
 							"variant": "declaration",
 							"kind": 16,
@@ -5032,7 +5190,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 28,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L28"
 								}
 							],
 							"type": {
@@ -5045,10 +5204,10 @@
 						{
 							"title": "Enumeration Members",
 							"children": [
-								132,
-								133,
 								134,
-								131
+								135,
+								136,
+								133
 							]
 						}
 					],
@@ -5056,17 +5215,19 @@
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 24,
-							"character": 12
+							"character": 12,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L24"
 						},
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 73,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L73"
 						}
 					]
 				},
 				{
-					"id": 121,
+					"id": 123,
 					"name": "TaskStatus",
 					"variant": "declaration",
 					"kind": 8,
@@ -5081,7 +5242,7 @@
 								"kind": "inline-tag",
 								"tag": "@link",
 								"text": "task",
-								"target": 155,
+								"target": 157,
 								"tsLinkText": "task"
 							},
 							{
@@ -5101,7 +5262,7 @@
 										"kind": "inline-tag",
 										"tag": "@link",
 										"text": "task",
-										"target": 155,
+										"target": 157,
 										"tsLinkText": "task"
 									},
 									{
@@ -5114,7 +5275,7 @@
 					},
 					"children": [
 						{
-							"id": 124,
+							"id": 126,
 							"name": "FERTIG",
 							"variant": "declaration",
 							"kind": 16,
@@ -5131,7 +5292,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 13,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L13"
 								}
 							],
 							"type": {
@@ -5140,7 +5302,7 @@
 							}
 						},
 						{
-							"id": 123,
+							"id": 125,
 							"name": "LAEUFT",
 							"variant": "declaration",
 							"kind": 16,
@@ -5157,7 +5319,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 11,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L11"
 								}
 							],
 							"type": {
@@ -5166,7 +5329,7 @@
 							}
 						},
 						{
-							"id": 125,
+							"id": 127,
 							"name": "MIST",
 							"variant": "declaration",
 							"kind": 16,
@@ -5183,7 +5346,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 15,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L15"
 								}
 							],
 							"type": {
@@ -5192,7 +5356,7 @@
 							}
 						},
 						{
-							"id": 122,
+							"id": 124,
 							"name": "PENDING",
 							"variant": "declaration",
 							"kind": 16,
@@ -5209,7 +5373,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 9,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L9"
 								}
 							],
 							"type": {
@@ -5222,10 +5387,10 @@
 						{
 							"title": "Enumeration Members",
 							"children": [
-								124,
-								123,
+								126,
 								125,
-								122
+								127,
+								124
 							]
 						}
 					],
@@ -5233,17 +5398,19 @@
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 7,
-							"character": 12
+							"character": 12,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L7"
 						},
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 44,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L44"
 						}
 					]
 				},
 				{
-					"id": 139,
+					"id": 141,
 					"name": "Kerle",
 					"variant": "declaration",
 					"kind": 256,
@@ -5279,7 +5446,7 @@
 					},
 					"children": [
 						{
-							"id": 140,
+							"id": 142,
 							"name": "id",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5296,7 +5463,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 113,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L113"
 								}
 							],
 							"type": {
@@ -5305,7 +5473,7 @@
 							}
 						},
 						{
-							"id": 142,
+							"id": 144,
 							"name": "internet_brief",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5322,7 +5490,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 117,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L117"
 								}
 							],
 							"type": {
@@ -5331,7 +5500,7 @@
 							}
 						},
 						{
-							"id": 143,
+							"id": 145,
 							"name": "role",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5348,7 +5517,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 119,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L119"
 								}
 							],
 							"type": {
@@ -5357,7 +5527,7 @@
 							}
 						},
 						{
-							"id": 141,
+							"id": 143,
 							"name": "soi_name",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5374,7 +5544,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 115,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L115"
 								}
 							],
 							"type": {
@@ -5387,10 +5558,10 @@
 						{
 							"title": "Properties",
 							"children": [
-								140,
 								142,
-								143,
-								141
+								144,
+								145,
+								143
 							]
 						}
 					],
@@ -5398,17 +5569,19 @@
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 111,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L111"
 						},
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 128,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L128"
 						}
 					]
 				},
 				{
-					"id": 155,
+					"id": 157,
 					"name": "Uffgabe",
 					"variant": "declaration",
 					"kind": 256,
@@ -5423,7 +5596,7 @@
 								"kind": "inline-tag",
 								"tag": "@link",
 								"text": "user",
-								"target": 139,
+								"target": 141,
 								"tsLinkText": "user"
 							},
 							{
@@ -5434,7 +5607,7 @@
 								"kind": "inline-tag",
 								"tag": "@link",
 								"text": "Uffgabe",
-								"target": 155
+								"target": 157
 							},
 							{
 								"kind": "text",
@@ -5444,7 +5617,7 @@
 								"kind": "inline-tag",
 								"tag": "@link",
 								"text": "TaskStatus",
-								"target": 121
+								"target": 123
 							},
 							{
 								"kind": "text",
@@ -5454,13 +5627,13 @@
 								"kind": "inline-tag",
 								"tag": "@link",
 								"text": "taschg-maenaedscha!TaschgMaenaedscha",
-								"target": 87
+								"target": 89
 							}
 						]
 					},
 					"children": [
 						{
-							"id": 161,
+							"id": 163,
 							"name": "assignee",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5479,18 +5652,19 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 172,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L172"
 								}
 							],
 							"type": {
 								"type": "reference",
-								"target": 139,
+								"target": 141,
 								"name": "Kerle",
-								"package": "mcp-typescribe"
+								"package": "@iflow-mcp/mcp-typescribe"
 							}
 						},
 						{
-							"id": 163,
+							"id": 165,
 							"name": "data",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5509,20 +5683,21 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 176,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L176"
 								}
 							],
 							"type": {
 								"type": "reference",
-								"target": 164,
+								"target": 166,
 								"name": "T",
-								"package": "mcp-typescribe",
+								"package": "@iflow-mcp/mcp-typescribe",
 								"qualifiedName": "Uffgabe.T",
 								"refersToTypeParameter": true
 							}
 						},
 						{
-							"id": 157,
+							"id": 159,
 							"name": "do_Tittel",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5539,7 +5714,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 164,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L164"
 								}
 							],
 							"type": {
@@ -5548,7 +5724,7 @@
 							}
 						},
 						{
-							"id": 162,
+							"id": 164,
 							"name": "dueDate",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5567,7 +5743,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 174,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L174"
 								}
 							],
 							"type": {
@@ -5582,7 +5759,7 @@
 							}
 						},
 						{
-							"id": 156,
+							"id": 158,
 							"name": "id",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5599,7 +5776,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 162,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L162"
 								}
 							],
 							"type": {
@@ -5608,7 +5786,7 @@
 							}
 						},
 						{
-							"id": 160,
+							"id": 162,
 							"name": "priority",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5625,18 +5803,19 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 170,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L170"
 								}
 							],
 							"type": {
 								"type": "reference",
-								"target": 130,
+								"target": 132,
 								"name": "Priority",
-								"package": "mcp-typescribe"
+								"package": "@iflow-mcp/mcp-typescribe"
 							}
 						},
 						{
-							"id": 159,
+							"id": 161,
 							"name": "status",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5653,18 +5832,19 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 168,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L168"
 								}
 							],
 							"type": {
 								"type": "reference",
-								"target": 121,
+								"target": 123,
 								"name": "TaskStatus",
-								"package": "mcp-typescribe"
+								"package": "@iflow-mcp/mcp-typescribe"
 							}
 						},
 						{
-							"id": 158,
+							"id": 160,
 							"name": "umWosGoots",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5681,7 +5861,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 166,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L166"
 								}
 							],
 							"type": {
@@ -5694,14 +5875,14 @@
 						{
 							"title": "Properties",
 							"children": [
-								161,
 								163,
-								157,
-								162,
-								156,
-								160,
+								165,
 								159,
-								158
+								164,
+								158,
+								162,
+								161,
+								160
 							]
 						}
 					],
@@ -5709,12 +5890,13 @@
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 160,
-							"character": 17
+							"character": 17,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L160"
 						}
 					],
 					"typeParameters": [
 						{
-							"id": 164,
+							"id": 166,
 							"name": "T",
 							"variant": "typeParam",
 							"kind": 131072,
@@ -5736,13 +5918,13 @@
 					"implementedBy": [
 						{
 							"type": "reference",
-							"target": 42,
+							"target": 44,
 							"name": "TaschgInEcht"
 						}
 					]
 				},
 				{
-					"id": 165,
+					"id": 167,
 					"name": "TaskOptions",
 					"variant": "declaration",
 					"kind": 2097152,
@@ -5757,7 +5939,7 @@
 					},
 					"children": [
 						{
-							"id": 167,
+							"id": 169,
 							"name": "autoAssign",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5776,7 +5958,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 184,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L184"
 								}
 							],
 							"type": {
@@ -5785,7 +5968,7 @@
 							}
 						},
 						{
-							"id": 168,
+							"id": 170,
 							"name": "defaultPriority",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5804,18 +5987,19 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 186,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L186"
 								}
 							],
 							"type": {
 								"type": "reference",
-								"target": 130,
+								"target": 132,
 								"name": "Priority",
-								"package": "mcp-typescribe"
+								"package": "@iflow-mcp/mcp-typescribe"
 							}
 						},
 						{
-							"id": 169,
+							"id": 171,
 							"name": "tags",
 							"variant": "declaration",
 							"kind": 1024,
@@ -5834,7 +6018,8 @@
 								{
 									"fileName": "src/sample-api/types.ts",
 									"line": 188,
-									"character": 2
+									"character": 2,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L188"
 								}
 							],
 							"type": {
@@ -5850,9 +6035,9 @@
 						{
 							"title": "Properties",
 							"children": [
-								167,
-								168,
-								169
+								169,
+								170,
+								171
 							]
 						}
 					],
@@ -5860,7 +6045,8 @@
 						{
 							"fileName": "src/sample-api/types.ts",
 							"line": 182,
-							"character": 12
+							"character": 12,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L182"
 						}
 					]
 				}
@@ -5869,29 +6055,29 @@
 				{
 					"title": "Namespaces",
 					"children": [
-						144,
-						135,
-						126
+						146,
+						137,
+						128
 					]
 				},
 				{
 					"title": "Enumerations",
 					"children": [
-						130,
-						121
+						132,
+						123
 					]
 				},
 				{
 					"title": "Interfaces",
 					"children": [
-						139,
-						155
+						141,
+						157
 					]
 				},
 				{
 					"title": "Type Aliases",
 					"children": [
-						165
+						167
 					]
 				}
 			],
@@ -5899,19 +6085,20 @@
 				{
 					"fileName": "src/sample-api/types.ts",
 					"line": 1,
-					"character": 0
+					"character": 0,
+					"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/types.ts#L1"
 				}
 			]
 		},
 		{
-			"id": 170,
+			"id": 172,
 			"name": "utils",
 			"variant": "declaration",
 			"kind": 2,
 			"flags": {},
 			"children": [
 				{
-					"id": 216,
+					"id": 218,
 					"name": "calculateEstimatedCompletion",
 					"variant": "declaration",
 					"kind": 64,
@@ -5920,12 +6107,13 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 196,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L196"
 						}
 					],
 					"signatures": [
 						{
-							"id": 217,
+							"id": 219,
 							"name": "calculateEstimatedCompletion",
 							"variant": "signature",
 							"kind": 4096,
@@ -5953,12 +6141,13 @@
 								{
 									"fileName": "src/sample-api/utils.ts",
 									"line": 196,
-									"character": 16
+									"character": 16,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L196"
 								}
 							],
 							"parameters": [
 								{
-									"id": 218,
+									"id": 220,
 									"name": "task",
 									"variant": "param",
 									"kind": 32768,
@@ -5973,13 +6162,13 @@
 									},
 									"type": {
 										"type": "reference",
-										"target": 155,
+										"target": 157,
 										"name": "Uffgabe",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								},
 								{
-									"id": 219,
+									"id": 221,
 									"name": "estimatedHoursPerPriority",
 									"variant": "param",
 									"kind": 32768,
@@ -6002,9 +6191,9 @@
 										"typeArguments": [
 											{
 												"type": "reference",
-												"target": 130,
+												"target": 132,
 												"name": "Priority",
-												"package": "mcp-typescribe"
+												"package": "@iflow-mcp/mcp-typescribe"
 											},
 											{
 												"type": "intrinsic",
@@ -6040,7 +6229,7 @@
 					]
 				},
 				{
-					"id": 179,
+					"id": 181,
 					"name": "filterTasks",
 					"variant": "declaration",
 					"kind": 64,
@@ -6049,12 +6238,13 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 41,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L41"
 						}
 					],
 					"signatures": [
 						{
-							"id": 180,
+							"id": 182,
 							"name": "filterTasks",
 							"variant": "signature",
 							"kind": 4096,
@@ -6082,19 +6272,20 @@
 								{
 									"fileName": "src/sample-api/utils.ts",
 									"line": 41,
-									"character": 16
+									"character": 16,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L41"
 								}
 							],
 							"typeParameters": [
 								{
-									"id": 181,
+									"id": 183,
 									"name": "T",
 									"variant": "typeParam",
 									"kind": 131072,
 									"flags": {},
 									"type": {
 										"type": "reference",
-										"target": 155,
+										"target": 157,
 										"typeArguments": [
 											{
 												"type": "intrinsic",
@@ -6102,13 +6293,13 @@
 											}
 										],
 										"name": "Uffgabe",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								}
 							],
 							"parameters": [
 								{
-									"id": 182,
+									"id": 184,
 									"name": "tasks",
 									"variant": "param",
 									"kind": 32768,
@@ -6125,15 +6316,15 @@
 										"type": "array",
 										"elementType": {
 											"type": "reference",
-											"target": 181,
+											"target": 183,
 											"name": "T",
-											"package": "mcp-typescribe",
+											"package": "@iflow-mcp/mcp-typescribe",
 											"refersToTypeParameter": true
 										}
 									}
 								},
 								{
-									"id": 183,
+									"id": 185,
 									"name": "criteria",
 									"variant": "param",
 									"kind": 32768,
@@ -6149,14 +6340,14 @@
 									"type": {
 										"type": "reflection",
 										"declaration": {
-											"id": 184,
+											"id": 186,
 											"name": "__type",
 											"variant": "declaration",
 											"kind": 65536,
 											"flags": {},
 											"children": [
 												{
-													"id": 187,
+													"id": 189,
 													"name": "assigneeId",
 													"variant": "declaration",
 													"kind": 1024,
@@ -6167,7 +6358,8 @@
 														{
 															"fileName": "src/sample-api/utils.ts",
 															"line": 46,
-															"character": 4
+															"character": 4,
+															"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L46"
 														}
 													],
 													"type": {
@@ -6176,7 +6368,7 @@
 													}
 												},
 												{
-													"id": 189,
+													"id": 191,
 													"name": "dueAfter",
 													"variant": "declaration",
 													"kind": 1024,
@@ -6187,7 +6379,35 @@
 														{
 															"fileName": "src/sample-api/utils.ts",
 															"line": 48,
-															"character": 4
+															"character": 4,
+															"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L48"
+														}
+													],
+													"type": {
+														"type": "reference",
+														"target": {
+															"packageName": "typescript",
+															"packagePath": "lib/lib.es5.d.ts",
+															"qualifiedName": "Date"
+														},
+														"name": "Date",
+														"package": "typescript"
+													}
+												},
+												{
+													"id": 190,
+													"name": "dueBefore",
+													"variant": "declaration",
+													"kind": 1024,
+													"flags": {
+														"isOptional": true
+													},
+													"sources": [
+														{
+															"fileName": "src/sample-api/utils.ts",
+															"line": 47,
+															"character": 4,
+															"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L47"
 														}
 													],
 													"type": {
@@ -6203,32 +6423,6 @@
 												},
 												{
 													"id": 188,
-													"name": "dueBefore",
-													"variant": "declaration",
-													"kind": 1024,
-													"flags": {
-														"isOptional": true
-													},
-													"sources": [
-														{
-															"fileName": "src/sample-api/utils.ts",
-															"line": 47,
-															"character": 4
-														}
-													],
-													"type": {
-														"type": "reference",
-														"target": {
-															"packageName": "typescript",
-															"packagePath": "lib/lib.es5.d.ts",
-															"qualifiedName": "Date"
-														},
-														"name": "Date",
-														"package": "typescript"
-													}
-												},
-												{
-													"id": 186,
 													"name": "priority",
 													"variant": "declaration",
 													"kind": 1024,
@@ -6239,18 +6433,19 @@
 														{
 															"fileName": "src/sample-api/utils.ts",
 															"line": 45,
-															"character": 4
+															"character": 4,
+															"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L45"
 														}
 													],
 													"type": {
 														"type": "reference",
-														"target": 130,
+														"target": 132,
 														"name": "Priority",
-														"package": "mcp-typescribe"
+														"package": "@iflow-mcp/mcp-typescribe"
 													}
 												},
 												{
-													"id": 185,
+													"id": 187,
 													"name": "status",
 													"variant": "declaration",
 													"kind": 1024,
@@ -6261,14 +6456,15 @@
 														{
 															"fileName": "src/sample-api/utils.ts",
 															"line": 44,
-															"character": 4
+															"character": 4,
+															"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L44"
 														}
 													],
 													"type": {
 														"type": "reference",
-														"target": 121,
+														"target": 123,
 														"name": "TaskStatus",
-														"package": "mcp-typescribe"
+														"package": "@iflow-mcp/mcp-typescribe"
 													}
 												}
 											],
@@ -6276,11 +6472,11 @@
 												{
 													"title": "Properties",
 													"children": [
-														187,
 														189,
+														191,
+														190,
 														188,
-														186,
-														185
+														187
 													]
 												}
 											],
@@ -6288,7 +6484,8 @@
 												{
 													"fileName": "src/sample-api/utils.ts",
 													"line": 43,
-													"character": 12
+													"character": 12,
+													"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L43"
 												}
 											]
 										}
@@ -6299,9 +6496,9 @@
 								"type": "array",
 								"elementType": {
 									"type": "reference",
-									"target": 181,
+									"target": 183,
 									"name": "T",
-									"package": "mcp-typescribe",
+									"package": "@iflow-mcp/mcp-typescribe",
 									"refersToTypeParameter": true
 								}
 							}
@@ -6309,7 +6506,7 @@
 					]
 				},
 				{
-					"id": 198,
+					"id": 200,
 					"name": "formatTask",
 					"variant": "declaration",
 					"kind": 64,
@@ -6347,27 +6544,31 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 132,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L132"
 						},
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 143,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L143"
 						},
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 154,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L154"
 						},
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 164,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L164"
 						}
 					],
 					"signatures": [
 						{
-							"id": 199,
+							"id": 201,
 							"name": "formatTask",
 							"variant": "signature",
 							"kind": 4096,
@@ -6395,12 +6596,13 @@
 								{
 									"fileName": "src/sample-api/utils.ts",
 									"line": 132,
-									"character": 16
+									"character": 16,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L132"
 								}
 							],
 							"parameters": [
 								{
-									"id": 200,
+									"id": 202,
 									"name": "task",
 									"variant": "param",
 									"kind": 32768,
@@ -6418,7 +6620,7 @@
 										"types": [
 											{
 												"type": "reference",
-												"target": 155,
+												"target": 157,
 												"typeArguments": [
 													{
 														"type": "intrinsic",
@@ -6426,19 +6628,19 @@
 													}
 												],
 												"name": "Uffgabe",
-												"package": "mcp-typescribe"
+												"package": "@iflow-mcp/mcp-typescribe"
 											},
 											{
 												"type": "reflection",
 												"declaration": {
-													"id": 201,
+													"id": 203,
 													"name": "__type",
 													"variant": "declaration",
 													"kind": 65536,
 													"flags": {},
 													"children": [
 														{
-															"id": 202,
+															"id": 204,
 															"name": "status",
 															"variant": "declaration",
 															"kind": 1024,
@@ -6447,14 +6649,15 @@
 																{
 																	"fileName": "src/sample-api/utils.ts",
 																	"line": 133,
-																	"character": 20
+																	"character": 20,
+																	"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L133"
 																}
 															],
 															"type": {
 																"type": "reference",
-																"target": 122,
+																"target": 124,
 																"name": "PENDING",
-																"package": "mcp-typescribe",
+																"package": "@iflow-mcp/mcp-typescribe",
 																"qualifiedName": "TaskStatus.PENDING"
 															}
 														}
@@ -6463,7 +6666,7 @@
 														{
 															"title": "Properties",
 															"children": [
-																202
+																204
 															]
 														}
 													],
@@ -6471,7 +6674,8 @@
 														{
 															"fileName": "src/sample-api/utils.ts",
 															"line": 133,
-															"character": 18
+															"character": 18,
+															"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L133"
 														}
 													]
 												}
@@ -6486,7 +6690,7 @@
 							}
 						},
 						{
-							"id": 203,
+							"id": 205,
 							"name": "formatTask",
 							"variant": "signature",
 							"kind": 4096,
@@ -6514,12 +6718,13 @@
 								{
 									"fileName": "src/sample-api/utils.ts",
 									"line": 143,
-									"character": 16
+									"character": 16,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L143"
 								}
 							],
 							"parameters": [
 								{
-									"id": 204,
+									"id": 206,
 									"name": "task",
 									"variant": "param",
 									"kind": 32768,
@@ -6537,7 +6742,7 @@
 										"types": [
 											{
 												"type": "reference",
-												"target": 155,
+												"target": 157,
 												"typeArguments": [
 													{
 														"type": "intrinsic",
@@ -6545,19 +6750,19 @@
 													}
 												],
 												"name": "Uffgabe",
-												"package": "mcp-typescribe"
+												"package": "@iflow-mcp/mcp-typescribe"
 											},
 											{
 												"type": "reflection",
 												"declaration": {
-													"id": 205,
+													"id": 207,
 													"name": "__type",
 													"variant": "declaration",
 													"kind": 65536,
 													"flags": {},
 													"children": [
 														{
-															"id": 206,
+															"id": 208,
 															"name": "status",
 															"variant": "declaration",
 															"kind": 1024,
@@ -6566,14 +6771,15 @@
 																{
 																	"fileName": "src/sample-api/utils.ts",
 																	"line": 144,
-																	"character": 20
+																	"character": 20,
+																	"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L144"
 																}
 															],
 															"type": {
 																"type": "reference",
-																"target": 123,
+																"target": 125,
 																"name": "LAEUFT",
-																"package": "mcp-typescribe",
+																"package": "@iflow-mcp/mcp-typescribe",
 																"qualifiedName": "TaskStatus.LAEUFT"
 															}
 														}
@@ -6582,7 +6788,7 @@
 														{
 															"title": "Properties",
 															"children": [
-																206
+																208
 															]
 														}
 													],
@@ -6590,7 +6796,8 @@
 														{
 															"fileName": "src/sample-api/utils.ts",
 															"line": 144,
-															"character": 18
+															"character": 18,
+															"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L144"
 														}
 													]
 												}
@@ -6605,7 +6812,7 @@
 							}
 						},
 						{
-							"id": 207,
+							"id": 209,
 							"name": "formatTask",
 							"variant": "signature",
 							"kind": 4096,
@@ -6633,12 +6840,13 @@
 								{
 									"fileName": "src/sample-api/utils.ts",
 									"line": 154,
-									"character": 16
+									"character": 16,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L154"
 								}
 							],
 							"parameters": [
 								{
-									"id": 208,
+									"id": 210,
 									"name": "task",
 									"variant": "param",
 									"kind": 32768,
@@ -6656,7 +6864,7 @@
 										"types": [
 											{
 												"type": "reference",
-												"target": 155,
+												"target": 157,
 												"typeArguments": [
 													{
 														"type": "intrinsic",
@@ -6664,19 +6872,19 @@
 													}
 												],
 												"name": "Uffgabe",
-												"package": "mcp-typescribe"
+												"package": "@iflow-mcp/mcp-typescribe"
 											},
 											{
 												"type": "reflection",
 												"declaration": {
-													"id": 209,
+													"id": 211,
 													"name": "__type",
 													"variant": "declaration",
 													"kind": 65536,
 													"flags": {},
 													"children": [
 														{
-															"id": 210,
+															"id": 212,
 															"name": "status",
 															"variant": "declaration",
 															"kind": 1024,
@@ -6685,7 +6893,8 @@
 																{
 																	"fileName": "src/sample-api/utils.ts",
 																	"line": 155,
-																	"character": 20
+																	"character": 20,
+																	"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L155"
 																}
 															],
 															"type": {
@@ -6693,16 +6902,16 @@
 																"types": [
 																	{
 																		"type": "reference",
-																		"target": 124,
+																		"target": 126,
 																		"name": "FERTIG",
-																		"package": "mcp-typescribe",
+																		"package": "@iflow-mcp/mcp-typescribe",
 																		"qualifiedName": "TaskStatus.FERTIG"
 																	},
 																	{
 																		"type": "reference",
-																		"target": 125,
+																		"target": 127,
 																		"name": "MIST",
-																		"package": "mcp-typescribe",
+																		"package": "@iflow-mcp/mcp-typescribe",
 																		"qualifiedName": "TaskStatus.MIST"
 																	}
 																]
@@ -6713,7 +6922,7 @@
 														{
 															"title": "Properties",
 															"children": [
-																210
+																212
 															]
 														}
 													],
@@ -6721,7 +6930,8 @@
 														{
 															"fileName": "src/sample-api/utils.ts",
 															"line": 155,
-															"character": 18
+															"character": 18,
+															"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L155"
 														}
 													]
 												}
@@ -6738,7 +6948,7 @@
 					]
 				},
 				{
-					"id": 211,
+					"id": 213,
 					"name": "isAdmin",
 					"variant": "declaration",
 					"kind": 64,
@@ -6747,12 +6957,13 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 185,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L185"
 						}
 					],
 					"signatures": [
 						{
-							"id": 212,
+							"id": 214,
 							"name": "isAdmin",
 							"variant": "signature",
 							"kind": 4096,
@@ -6780,12 +6991,13 @@
 								{
 									"fileName": "src/sample-api/utils.ts",
 									"line": 185,
-									"character": 16
+									"character": 16,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L185"
 								}
 							],
 							"parameters": [
 								{
-									"id": 213,
+									"id": 215,
 									"name": "user",
 									"variant": "param",
 									"kind": 32768,
@@ -6800,9 +7012,9 @@
 									},
 									"type": {
 										"type": "reference",
-										"target": 139,
+										"target": 141,
 										"name": "Kerle",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								}
 							],
@@ -6815,21 +7027,21 @@
 									"types": [
 										{
 											"type": "reference",
-											"target": 139,
+											"target": 141,
 											"name": "Kerle",
-											"package": "mcp-typescribe"
+											"package": "@iflow-mcp/mcp-typescribe"
 										},
 										{
 											"type": "reflection",
 											"declaration": {
-												"id": 214,
+												"id": 216,
 												"name": "__type",
 												"variant": "declaration",
 												"kind": 65536,
 												"flags": {},
 												"children": [
 													{
-														"id": 215,
+														"id": 217,
 														"name": "role",
 														"variant": "declaration",
 														"kind": 1024,
@@ -6838,7 +7050,8 @@
 															{
 																"fileName": "src/sample-api/utils.ts",
 																"line": 185,
-																"character": 56
+																"character": 56,
+																"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L185"
 															}
 														],
 														"type": {
@@ -6851,7 +7064,7 @@
 													{
 														"title": "Properties",
 														"children": [
-															215
+															217
 														]
 													}
 												],
@@ -6859,7 +7072,8 @@
 													{
 														"fileName": "src/sample-api/utils.ts",
 														"line": 185,
-														"character": 54
+														"character": 54,
+														"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L185"
 													}
 												]
 											}
@@ -6871,7 +7085,7 @@
 					]
 				},
 				{
-					"id": 194,
+					"id": 196,
 					"name": "kopiera",
 					"variant": "declaration",
 					"kind": 64,
@@ -6880,12 +7094,13 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 112,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L112"
 						}
 					],
 					"signatures": [
 						{
-							"id": 195,
+							"id": 197,
 							"name": "kopiera",
 							"variant": "signature",
 							"kind": 4096,
@@ -6900,7 +7115,7 @@
 										"kind": "inline-tag",
 										"tag": "@link",
 										"text": "task",
-										"target": 155,
+										"target": 157,
 										"tsLinkText": "task"
 									},
 									{
@@ -6924,12 +7139,13 @@
 								{
 									"fileName": "src/sample-api/utils.ts",
 									"line": 112,
-									"character": 16
+									"character": 16,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L112"
 								}
 							],
 							"typeParameters": [
 								{
-									"id": 196,
+									"id": 198,
 									"name": "T",
 									"variant": "typeParam",
 									"kind": 131072,
@@ -6938,7 +7154,7 @@
 							],
 							"parameters": [
 								{
-									"id": 197,
+									"id": 199,
 									"name": "task",
 									"variant": "param",
 									"kind": 32768,
@@ -6949,7 +7165,7 @@
 												"kind": "inline-tag",
 												"tag": "@link",
 												"text": "task",
-												"target": 155,
+												"target": 157,
 												"tsLinkText": "task"
 											},
 											{
@@ -6960,41 +7176,41 @@
 									},
 									"type": {
 										"type": "reference",
-										"target": 155,
+										"target": 157,
 										"typeArguments": [
 											{
 												"type": "reference",
-												"target": 196,
+												"target": 198,
 												"name": "T",
-												"package": "mcp-typescribe",
+												"package": "@iflow-mcp/mcp-typescribe",
 												"refersToTypeParameter": true
 											}
 										],
 										"name": "Uffgabe",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								}
 							],
 							"type": {
 								"type": "reference",
-								"target": 42,
+								"target": 44,
 								"typeArguments": [
 									{
 										"type": "reference",
-										"target": 196,
+										"target": 198,
 										"name": "T",
-										"package": "mcp-typescribe",
+										"package": "@iflow-mcp/mcp-typescribe",
 										"refersToTypeParameter": true
 									}
 								],
 								"name": "TaschgInEcht",
-								"package": "mcp-typescribe"
+								"package": "@iflow-mcp/mcp-typescribe"
 							}
 						}
 					]
 				},
 				{
-					"id": 175,
+					"id": 177,
 					"name": "sortByDueDate",
 					"variant": "declaration",
 					"kind": 64,
@@ -7003,12 +7219,13 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 26,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L26"
 						}
 					],
 					"signatures": [
 						{
-							"id": 176,
+							"id": 178,
 							"name": "sortByDueDate",
 							"variant": "signature",
 							"kind": 4096,
@@ -7036,19 +7253,20 @@
 								{
 									"fileName": "src/sample-api/utils.ts",
 									"line": 26,
-									"character": 16
+									"character": 16,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L26"
 								}
 							],
 							"typeParameters": [
 								{
-									"id": 177,
+									"id": 179,
 									"name": "T",
 									"variant": "typeParam",
 									"kind": 131072,
 									"flags": {},
 									"type": {
 										"type": "reference",
-										"target": 155,
+										"target": 157,
 										"typeArguments": [
 											{
 												"type": "intrinsic",
@@ -7056,13 +7274,13 @@
 											}
 										],
 										"name": "Uffgabe",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								}
 							],
 							"parameters": [
 								{
-									"id": 178,
+									"id": 180,
 									"name": "tasks",
 									"variant": "param",
 									"kind": 32768,
@@ -7079,9 +7297,9 @@
 										"type": "array",
 										"elementType": {
 											"type": "reference",
-											"target": 177,
+											"target": 179,
 											"name": "T",
-											"package": "mcp-typescribe",
+											"package": "@iflow-mcp/mcp-typescribe",
 											"refersToTypeParameter": true
 										}
 									}
@@ -7091,9 +7309,9 @@
 								"type": "array",
 								"elementType": {
 									"type": "reference",
-									"target": 177,
+									"target": 179,
 									"name": "T",
-									"package": "mcp-typescribe",
+									"package": "@iflow-mcp/mcp-typescribe",
 									"refersToTypeParameter": true
 								}
 							}
@@ -7101,7 +7319,7 @@
 					]
 				},
 				{
-					"id": 171,
+					"id": 173,
 					"name": "sortByPriority",
 					"variant": "declaration",
 					"kind": 64,
@@ -7110,12 +7328,13 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 16,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L16"
 						}
 					],
 					"signatures": [
 						{
-							"id": 172,
+							"id": 174,
 							"name": "sortByPriority",
 							"variant": "signature",
 							"kind": 4096,
@@ -7130,7 +7349,7 @@
 										"kind": "inline-tag",
 										"tag": "@link",
 										"text": "tasks",
-										"target": 155,
+										"target": 157,
 										"tsLinkText": "tasks"
 									},
 									{
@@ -7154,19 +7373,20 @@
 								{
 									"fileName": "src/sample-api/utils.ts",
 									"line": 16,
-									"character": 16
+									"character": 16,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L16"
 								}
 							],
 							"typeParameters": [
 								{
-									"id": 173,
+									"id": 175,
 									"name": "T",
 									"variant": "typeParam",
 									"kind": 131072,
 									"flags": {},
 									"type": {
 										"type": "reference",
-										"target": 155,
+										"target": 157,
 										"typeArguments": [
 											{
 												"type": "intrinsic",
@@ -7174,13 +7394,13 @@
 											}
 										],
 										"name": "Uffgabe",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								}
 							],
 							"parameters": [
 								{
-									"id": 174,
+									"id": 176,
 									"name": "tasks",
 									"variant": "param",
 									"kind": 32768,
@@ -7197,9 +7417,9 @@
 										"type": "array",
 										"elementType": {
 											"type": "reference",
-											"target": 173,
+											"target": 175,
 											"name": "T",
-											"package": "mcp-typescribe",
+											"package": "@iflow-mcp/mcp-typescribe",
 											"refersToTypeParameter": true
 										}
 									}
@@ -7209,9 +7429,9 @@
 								"type": "array",
 								"elementType": {
 									"type": "reference",
-									"target": 173,
+									"target": 175,
 									"name": "T",
-									"package": "mcp-typescribe",
+									"package": "@iflow-mcp/mcp-typescribe",
 									"refersToTypeParameter": true
 								}
 							}
@@ -7219,7 +7439,7 @@
 					]
 				},
 				{
-					"id": 190,
+					"id": 192,
 					"name": "summarizeTasksByStatus",
 					"variant": "declaration",
 					"kind": 64,
@@ -7228,12 +7448,13 @@
 						{
 							"fileName": "src/sample-api/utils.ts",
 							"line": 89,
-							"character": 16
+							"character": 16,
+							"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L89"
 						}
 					],
 					"signatures": [
 						{
-							"id": 191,
+							"id": 193,
 							"name": "summarizeTasksByStatus",
 							"variant": "signature",
 							"kind": 4096,
@@ -7261,19 +7482,20 @@
 								{
 									"fileName": "src/sample-api/utils.ts",
 									"line": 89,
-									"character": 16
+									"character": 16,
+									"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L89"
 								}
 							],
 							"typeParameters": [
 								{
-									"id": 192,
+									"id": 194,
 									"name": "T",
 									"variant": "typeParam",
 									"kind": 131072,
 									"flags": {},
 									"type": {
 										"type": "reference",
-										"target": 155,
+										"target": 157,
 										"typeArguments": [
 											{
 												"type": "intrinsic",
@@ -7281,13 +7503,13 @@
 											}
 										],
 										"name": "Uffgabe",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									}
 								}
 							],
 							"parameters": [
 								{
-									"id": 193,
+									"id": 195,
 									"name": "tasks",
 									"variant": "param",
 									"kind": 32768,
@@ -7304,9 +7526,9 @@
 										"type": "array",
 										"elementType": {
 											"type": "reference",
-											"target": 192,
+											"target": 194,
 											"name": "T",
-											"package": "mcp-typescribe",
+											"package": "@iflow-mcp/mcp-typescribe",
 											"refersToTypeParameter": true
 										}
 									}
@@ -7322,9 +7544,9 @@
 								"typeArguments": [
 									{
 										"type": "reference",
-										"target": 121,
+										"target": 123,
 										"name": "TaskStatus",
-										"package": "mcp-typescribe"
+										"package": "@iflow-mcp/mcp-typescribe"
 									},
 									{
 										"type": "intrinsic",
@@ -7342,14 +7564,14 @@
 				{
 					"title": "Functions",
 					"children": [
-						216,
-						179,
-						198,
-						211,
-						194,
-						175,
-						171,
-						190
+						218,
+						181,
+						200,
+						213,
+						196,
+						177,
+						173,
+						192
 					]
 				}
 			],
@@ -7357,7 +7579,8 @@
 				{
 					"fileName": "src/sample-api/utils.ts",
 					"line": 1,
-					"character": 0
+					"character": 0,
+					"url": "https://github.com/iflow-mcp/mcp-typescribe/blob/7b3385f46e4772ba948fc3ea09d4f5dfc271613e/src/sample-api/utils.ts#L1"
 				}
 			]
 		}
@@ -7368,12 +7591,12 @@
 			"children": [
 				1,
 				6,
-				120,
-				170
+				122,
+				172
 			]
 		}
 	],
-	"packageName": "mcp-typescribe",
+	"packageName": "@iflow-mcp/mcp-typescribe",
 	"readme": [
 		{
 			"kind": "text",
@@ -7391,17 +7614,17 @@
 	],
 	"symbolIdMap": {
 		"1": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/index.ts",
 			"qualifiedName": ""
 		},
 		"6": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": ""
 		},
 		"7": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "UffgabeFaehler"
 		},
@@ -7456,17 +7679,17 @@
 			"qualifiedName": "__global.ErrorConstructor.stackTraceLimit"
 		},
 		"18": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "UffgabeFaehler.__constructor"
 		},
 		"19": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "UffgabeFaehler"
 		},
 		"20": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "message"
 		},
@@ -7486,14 +7709,14 @@
 			"qualifiedName": "Error.stack"
 		},
 		"24": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "UffgabeWechFaehler"
+			"packageName": "typescript",
+			"packagePath": "lib/lib.es2022.error.d.ts",
+			"qualifiedName": "Error.cause"
 		},
 		"25": {
-			"packageName": "@types/node",
-			"packagePath": "globals.d.ts",
-			"qualifiedName": "__global.ErrorConstructor.captureStackTrace"
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "UffgabeWechFaehler"
 		},
 		"26": {
 			"packageName": "@types/node",
@@ -7503,22 +7726,22 @@
 		"27": {
 			"packageName": "@types/node",
 			"packagePath": "globals.d.ts",
-			"qualifiedName": "targetObject"
+			"qualifiedName": "__global.ErrorConstructor.captureStackTrace"
 		},
 		"28": {
 			"packageName": "@types/node",
 			"packagePath": "globals.d.ts",
-			"qualifiedName": "constructorOpt"
+			"qualifiedName": "targetObject"
 		},
 		"29": {
 			"packageName": "@types/node",
 			"packagePath": "globals.d.ts",
-			"qualifiedName": "__global.ErrorConstructor.prepareStackTrace"
+			"qualifiedName": "constructorOpt"
 		},
 		"30": {
 			"packageName": "@types/node",
 			"packagePath": "globals.d.ts",
-			"qualifiedName": "__type"
+			"qualifiedName": "__global.ErrorConstructor.prepareStackTrace"
 		},
 		"31": {
 			"packageName": "@types/node",
@@ -7528,970 +7751,980 @@
 		"32": {
 			"packageName": "@types/node",
 			"packagePath": "globals.d.ts",
-			"qualifiedName": "err"
+			"qualifiedName": "__type"
 		},
 		"33": {
 			"packageName": "@types/node",
 			"packagePath": "globals.d.ts",
-			"qualifiedName": "stackTraces"
+			"qualifiedName": "err"
 		},
 		"34": {
 			"packageName": "@types/node",
 			"packagePath": "globals.d.ts",
-			"qualifiedName": "__global.ErrorConstructor.stackTraceLimit"
+			"qualifiedName": "stackTraces"
 		},
 		"35": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@types/node",
+			"packagePath": "globals.d.ts",
+			"qualifiedName": "__global.ErrorConstructor.stackTraceLimit"
+		},
+		"36": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "UffgabeWechFaehler.__constructor"
 		},
-		"36": {
-			"packageName": "mcp-typescribe",
+		"37": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "UffgabeWechFaehler"
 		},
-		"37": {
-			"packageName": "mcp-typescribe",
+		"38": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "taskId"
 		},
-		"38": {
-			"packageName": "mcp-typescribe",
+		"39": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "UffgabeWechFaehler.taskId"
-		},
-		"39": {
-			"packageName": "typescript",
-			"packagePath": "lib/lib.es5.d.ts",
-			"qualifiedName": "Error.name"
 		},
 		"40": {
 			"packageName": "typescript",
 			"packagePath": "lib/lib.es5.d.ts",
-			"qualifiedName": "Error.message"
+			"qualifiedName": "Error.name"
 		},
 		"41": {
 			"packageName": "typescript",
 			"packagePath": "lib/lib.es5.d.ts",
-			"qualifiedName": "Error.stack"
+			"qualifiedName": "Error.message"
 		},
 		"42": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgInEcht"
+			"packageName": "typescript",
+			"packagePath": "lib/lib.es5.d.ts",
+			"qualifiedName": "Error.stack"
 		},
 		"43": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgInEcht.__constructor"
+			"packageName": "typescript",
+			"packagePath": "lib/lib.es2022.error.d.ts",
+			"qualifiedName": "Error.cause"
 		},
 		"44": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht"
 		},
 		"45": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgInEcht.__constructor"
+		},
+		"46": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgInEcht"
+		},
+		"47": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.T"
 		},
-		"46": {
-			"packageName": "mcp-typescribe",
+		"48": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "task"
 		},
-		"47": {
-			"packageName": "mcp-typescribe",
+		"49": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "__type"
 		},
-		"48": {
-			"packageName": "mcp-typescribe",
+		"50": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "__type.status"
 		},
-		"49": {
-			"packageName": "mcp-typescribe",
+		"51": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.id"
 		},
-		"50": {
-			"packageName": "mcp-typescribe",
+		"52": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.do_Tittel"
 		},
-		"51": {
-			"packageName": "mcp-typescribe",
+		"53": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.umWosGoots"
 		},
-		"52": {
-			"packageName": "mcp-typescribe",
+		"54": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.status"
 		},
-		"53": {
-			"packageName": "mcp-typescribe",
+		"55": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.priority"
 		},
-		"54": {
-			"packageName": "mcp-typescribe",
+		"56": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.assignee"
 		},
-		"55": {
-			"packageName": "mcp-typescribe",
+		"57": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.dueDate"
 		},
-		"56": {
-			"packageName": "mcp-typescribe",
+		"58": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.data"
 		},
-		"57": {
-			"packageName": "mcp-typescribe",
+		"59": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.createdAt"
 		},
-		"58": {
-			"packageName": "mcp-typescribe",
+		"60": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.updatedAt"
 		},
-		"63": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgInEcht.korrigiera"
-		},
-		"64": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgInEcht.korrigiera"
-		},
 		"65": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "status"
+			"qualifiedName": "TaschgInEcht.korrigiera"
 		},
 		"66": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgInEcht.ueberladeNeueWerte"
+			"qualifiedName": "TaschgInEcht.korrigiera"
 		},
 		"67": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgInEcht.ueberladeNeueWerte"
-		},
-		"68": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "status"
 		},
+		"68": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgInEcht.ueberladeNeueWerte"
+		},
 		"69": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.ueberladeNeueWerte"
 		},
 		"70": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "data"
+			"qualifiedName": "status"
 		},
 		"71": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.ueberladeNeueWerte"
 		},
 		"72": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "status"
-		},
-		"73": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "data"
 		},
-		"74": {
-			"packageName": "mcp-typescribe",
+		"73": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgInEcht.delegiera"
+			"qualifiedName": "TaschgInEcht.ueberladeNeueWerte"
+		},
+		"74": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "status"
 		},
 		"75": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "data"
+		},
+		"76": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.delegiera"
 		},
-		"76": {
-			"packageName": "mcp-typescribe",
+		"77": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgInEcht.delegiera"
+		},
+		"78": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "user"
 		},
-		"77": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgInEcht.wasWarDavor"
-		},
-		"78": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgInEcht.wasWarDavor"
-		},
 		"79": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgInEcht.wasWarDavor"
+		},
+		"80": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgInEcht.wasWarDavor"
+		},
+		"81": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "__type"
 		},
-		"80": {
-			"packageName": "mcp-typescribe",
+		"82": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "__type.status"
 		},
-		"81": {
-			"packageName": "mcp-typescribe",
+		"83": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "__type.timestamp"
 		},
-		"82": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgInEcht.ojeZuSpaet"
-		},
-		"83": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgInEcht.ojeZuSpaet"
-		},
 		"84": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgInEcht.toString"
+			"qualifiedName": "TaschgInEcht.ojeZuSpaet"
 		},
 		"85": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgInEcht.ojeZuSpaet"
+		},
+		"86": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.toString"
 		},
-		"86": {
-			"packageName": "mcp-typescribe",
+		"87": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgInEcht.toString"
+		},
+		"88": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht.T"
 		},
-		"87": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha"
-		},
-		"88": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha.__constructor"
-		},
 		"89": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgMaenaedscha"
 		},
 		"90": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha.T"
+			"qualifiedName": "TaschgMaenaedscha.__constructor"
 		},
 		"91": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgMaenaedscha"
 		},
 		"92": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgMaenaedscha.T"
 		},
 		"93": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgMaenaedscha"
+		},
+		"94": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgMaenaedscha.T"
+		},
+		"95": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "nextId"
 		},
-		"94": {
-			"packageName": "mcp-typescribe",
+		"96": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgMaenaedscha"
 		},
-		"95": {
-			"packageName": "mcp-typescribe",
+		"97": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgMaenaedscha.T"
 		},
-		"96": {
-			"packageName": "mcp-typescribe",
+		"98": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "tasks"
 		},
-		"99": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha.bauWatt"
-		},
-		"100": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha.bauWatt"
-		},
 		"101": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgMaenaedscha.bauWatt"
+		},
+		"102": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgMaenaedscha.bauWatt"
+		},
+		"103": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "title"
 		},
-		"102": {
-			"packageName": "mcp-typescribe",
+		"104": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "description"
 		},
-		"103": {
-			"packageName": "mcp-typescribe",
+		"105": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "priority"
 		},
-		"104": {
-			"packageName": "mcp-typescribe",
+		"106": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "options"
 		},
-		"105": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha.suchs"
-		},
-		"106": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha.suchs"
-		},
 		"107": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgMaenaedscha.suchs"
+		},
+		"108": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgMaenaedscha.suchs"
+		},
+		"109": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "id"
 		},
-		"108": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha.iWillAelles"
-		},
-		"109": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha.iWillAelles"
-		},
 		"110": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha.holsMir"
+			"qualifiedName": "TaschgMaenaedscha.iWillAelles"
 		},
 		"111": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgMaenaedscha.iWillAelles"
+		},
+		"112": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgMaenaedscha.holsMir"
 		},
-		"112": {
-			"packageName": "mcp-typescribe",
+		"113": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgMaenaedscha.holsMir"
+		},
+		"114": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "status"
 		},
-		"113": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha.holsFuerEnKerle"
-		},
-		"114": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha.holsFuerEnKerle"
-		},
 		"115": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgMaenaedscha.holsFuerEnKerle"
+		},
+		"116": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgMaenaedscha.holsFuerEnKerle"
+		},
+		"117": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "userId"
 		},
-		"116": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha.wechDamit"
-		},
-		"117": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
-			"qualifiedName": "TaschgMaenaedscha.wechDamit"
-		},
 		"118": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgMaenaedscha.wechDamit"
+		},
+		"119": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
+			"qualifiedName": "TaschgMaenaedscha.wechDamit"
+		},
+		"120": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "id"
 		},
-		"119": {
-			"packageName": "mcp-typescribe",
+		"121": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgMaenaedscha.T"
 		},
-		"120": {
-			"packageName": "mcp-typescribe",
+		"122": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": ""
 		},
-		"121": {
-			"packageName": "mcp-typescribe",
+		"123": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "TaskStatus"
 		},
-		"122": {
-			"packageName": "mcp-typescribe",
+		"124": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "TaskStatus.PENDING"
 		},
-		"123": {
-			"packageName": "mcp-typescribe",
+		"125": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "TaskStatus.LAEUFT"
 		},
-		"124": {
-			"packageName": "mcp-typescribe",
+		"126": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "TaskStatus.FERTIG"
 		},
-		"125": {
-			"packageName": "mcp-typescribe",
+		"127": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "TaskStatus.MIST"
 		},
-		"126": {
-			"packageName": "mcp-typescribe",
+		"128": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "TaskStatus"
 		},
-		"127": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/types.ts",
-			"qualifiedName": "TaskStatus.prettyPrintTaskStatus"
-		},
-		"128": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/types.ts",
-			"qualifiedName": "TaskStatus.prettyPrintTaskStatus"
-		},
 		"129": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/types.ts",
+			"qualifiedName": "TaskStatus.prettyPrintTaskStatus"
+		},
+		"130": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/types.ts",
+			"qualifiedName": "TaskStatus.prettyPrintTaskStatus"
+		},
+		"131": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "status"
 		},
-		"130": {
-			"packageName": "mcp-typescribe",
+		"132": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Priority"
 		},
-		"131": {
-			"packageName": "mcp-typescribe",
+		"133": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Priority.WENIG"
 		},
-		"132": {
-			"packageName": "mcp-typescribe",
+		"134": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Priority.GEHT_SO"
 		},
-		"133": {
-			"packageName": "mcp-typescribe",
+		"135": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Priority.SCHNELL"
 		},
-		"134": {
-			"packageName": "mcp-typescribe",
+		"136": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Priority.UI_UI_UI"
 		},
-		"135": {
-			"packageName": "mcp-typescribe",
+		"137": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Priority"
 		},
-		"136": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/types.ts",
-			"qualifiedName": "Priority.prettyPrintPriority"
-		},
-		"137": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/types.ts",
-			"qualifiedName": "Priority.prettyPrintPriority"
-		},
 		"138": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/types.ts",
+			"qualifiedName": "Priority.prettyPrintPriority"
+		},
+		"139": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/types.ts",
+			"qualifiedName": "Priority.prettyPrintPriority"
+		},
+		"140": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "priority"
 		},
-		"139": {
-			"packageName": "mcp-typescribe",
+		"141": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Kerle"
 		},
-		"140": {
-			"packageName": "mcp-typescribe",
+		"142": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Kerle.id"
 		},
-		"141": {
-			"packageName": "mcp-typescribe",
+		"143": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Kerle.soi_name"
 		},
-		"142": {
-			"packageName": "mcp-typescribe",
+		"144": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Kerle.internet_brief"
 		},
-		"143": {
-			"packageName": "mcp-typescribe",
+		"145": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Kerle.role"
 		},
-		"144": {
-			"packageName": "mcp-typescribe",
+		"146": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Kerle"
 		},
-		"149": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/types.ts",
-			"qualifiedName": "Kerle.create"
-		},
-		"150": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/types.ts",
-			"qualifiedName": "Kerle.create"
-		},
 		"151": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/types.ts",
+			"qualifiedName": "Kerle.create"
+		},
+		"152": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/types.ts",
+			"qualifiedName": "Kerle.create"
+		},
+		"153": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "id"
 		},
-		"152": {
-			"packageName": "mcp-typescribe",
+		"154": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "name"
 		},
-		"153": {
-			"packageName": "mcp-typescribe",
+		"155": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "email"
 		},
-		"154": {
-			"packageName": "mcp-typescribe",
+		"156": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "role"
 		},
-		"155": {
-			"packageName": "mcp-typescribe",
+		"157": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Uffgabe"
 		},
-		"156": {
-			"packageName": "mcp-typescribe",
+		"158": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Uffgabe.id"
 		},
-		"157": {
-			"packageName": "mcp-typescribe",
+		"159": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Uffgabe.do_Tittel"
 		},
-		"158": {
-			"packageName": "mcp-typescribe",
+		"160": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Uffgabe.umWosGoots"
 		},
-		"159": {
-			"packageName": "mcp-typescribe",
+		"161": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Uffgabe.status"
 		},
-		"160": {
-			"packageName": "mcp-typescribe",
+		"162": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Uffgabe.priority"
 		},
-		"161": {
-			"packageName": "mcp-typescribe",
+		"163": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Uffgabe.assignee"
 		},
-		"162": {
-			"packageName": "mcp-typescribe",
+		"164": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Uffgabe.dueDate"
 		},
-		"163": {
-			"packageName": "mcp-typescribe",
+		"165": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Uffgabe.data"
 		},
-		"164": {
-			"packageName": "mcp-typescribe",
+		"166": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Uffgabe.T"
 		},
-		"165": {
-			"packageName": "mcp-typescribe",
+		"167": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "TaskOptions"
 		},
-		"167": {
-			"packageName": "mcp-typescribe",
+		"169": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "__type.autoAssign"
 		},
-		"168": {
-			"packageName": "mcp-typescribe",
+		"170": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "__type.defaultPriority"
 		},
-		"169": {
-			"packageName": "mcp-typescribe",
+		"171": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "__type.tags"
 		},
-		"170": {
-			"packageName": "mcp-typescribe",
+		"172": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": ""
 		},
-		"171": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "sortByPriority"
-		},
-		"172": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "sortByPriority"
-		},
 		"173": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "T"
+			"qualifiedName": "sortByPriority"
 		},
 		"174": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "tasks"
+			"qualifiedName": "sortByPriority"
 		},
 		"175": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "sortByDueDate"
+			"qualifiedName": "T"
 		},
 		"176": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "tasks"
+		},
+		"177": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "sortByDueDate"
 		},
-		"177": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "T"
-		},
 		"178": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "tasks"
+			"qualifiedName": "sortByDueDate"
 		},
 		"179": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "filterTasks"
-		},
-		"180": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "filterTasks"
-		},
-		"181": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "T"
 		},
-		"182": {
-			"packageName": "mcp-typescribe",
+		"180": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "tasks"
 		},
+		"181": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "filterTasks"
+		},
+		"182": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "filterTasks"
+		},
 		"183": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "T"
+		},
+		"184": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "tasks"
+		},
+		"185": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "criteria"
 		},
-		"184": {
-			"packageName": "mcp-typescribe",
+		"186": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "__type"
 		},
-		"185": {
-			"packageName": "mcp-typescribe",
+		"187": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "__type.status"
 		},
-		"186": {
-			"packageName": "mcp-typescribe",
+		"188": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "__type.priority"
 		},
-		"187": {
-			"packageName": "mcp-typescribe",
+		"189": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "__type.assigneeId"
 		},
-		"188": {
-			"packageName": "mcp-typescribe",
+		"190": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "__type.dueBefore"
 		},
-		"189": {
-			"packageName": "mcp-typescribe",
+		"191": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "__type.dueAfter"
 		},
-		"190": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "summarizeTasksByStatus"
-		},
-		"191": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "summarizeTasksByStatus"
-		},
 		"192": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "summarizeTasksByStatus"
+		},
+		"193": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "summarizeTasksByStatus"
+		},
+		"194": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "T"
 		},
-		"193": {
-			"packageName": "mcp-typescribe",
+		"195": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "tasks"
 		},
-		"194": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "kopiera"
-		},
-		"195": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "kopiera"
-		},
 		"196": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "kopiera"
+		},
+		"197": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "kopiera"
+		},
+		"198": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "T"
 		},
-		"197": {
-			"packageName": "mcp-typescribe",
+		"199": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "task"
-		},
-		"198": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "formatTask"
-		},
-		"199": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "formatTask"
 		},
 		"200": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "task"
+			"qualifiedName": "formatTask"
 		},
 		"201": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "__type"
+			"qualifiedName": "formatTask"
 		},
 		"202": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "__type.status"
+			"qualifiedName": "task"
 		},
 		"203": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "formatTask"
+			"qualifiedName": "__type"
 		},
 		"204": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "task"
-		},
-		"205": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "__type"
-		},
-		"206": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "__type.status"
 		},
-		"207": {
-			"packageName": "mcp-typescribe",
+		"205": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "formatTask"
 		},
-		"208": {
-			"packageName": "mcp-typescribe",
+		"206": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "task"
 		},
-		"209": {
-			"packageName": "mcp-typescribe",
+		"207": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "__type"
 		},
-		"210": {
-			"packageName": "mcp-typescribe",
+		"208": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "__type.status"
 		},
-		"211": {
-			"packageName": "mcp-typescribe",
+		"209": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "isAdmin"
+			"qualifiedName": "formatTask"
+		},
+		"210": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "task"
+		},
+		"211": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "__type"
 		},
 		"212": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "__type.status"
+		},
+		"213": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "isAdmin"
 		},
-		"213": {
-			"packageName": "mcp-typescribe",
+		"214": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "isAdmin"
+		},
+		"215": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "user"
 		},
-		"214": {
-			"packageName": "mcp-typescribe",
+		"216": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "__type"
 		},
-		"215": {
-			"packageName": "mcp-typescribe",
+		"217": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "__type.role"
 		},
-		"216": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "calculateEstimatedCompletion"
-		},
-		"217": {
-			"packageName": "mcp-typescribe",
-			"packagePath": "src/sample-api/utils.ts",
-			"qualifiedName": "calculateEstimatedCompletion"
-		},
 		"218": {
-			"packageName": "mcp-typescribe",
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "calculateEstimatedCompletion"
+		},
+		"219": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
+			"packagePath": "src/sample-api/utils.ts",
+			"qualifiedName": "calculateEstimatedCompletion"
+		},
+		"220": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "task"
 		},
-		"219": {
-			"packageName": "mcp-typescribe",
+		"221": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "estimatedHoursPerPriority"
 		},
-		"220": {
-			"packageName": "mcp-typescribe",
+		"222": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "TaskStatus"
 		},
-		"221": {
-			"packageName": "mcp-typescribe",
+		"223": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Priority"
 		},
-		"222": {
-			"packageName": "mcp-typescribe",
+		"224": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Kerle"
 		},
-		"223": {
-			"packageName": "mcp-typescribe",
+		"225": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "Uffgabe"
 		},
-		"224": {
-			"packageName": "mcp-typescribe",
+		"226": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/types.ts",
 			"qualifiedName": "TaskOptions"
 		},
-		"225": {
-			"packageName": "mcp-typescribe",
+		"227": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "UffgabeFaehler"
 		},
-		"226": {
-			"packageName": "mcp-typescribe",
+		"228": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "UffgabeWechFaehler"
 		},
-		"227": {
-			"packageName": "mcp-typescribe",
+		"229": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgInEcht"
 		},
-		"228": {
-			"packageName": "mcp-typescribe",
+		"230": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/taschg-maenaedscha.ts",
 			"qualifiedName": "TaschgMaenaedscha"
 		},
-		"229": {
-			"packageName": "mcp-typescribe",
+		"231": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "sortByPriority"
 		},
-		"230": {
-			"packageName": "mcp-typescribe",
+		"232": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "sortByDueDate"
 		},
-		"231": {
-			"packageName": "mcp-typescribe",
+		"233": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "filterTasks"
 		},
-		"232": {
-			"packageName": "mcp-typescribe",
+		"234": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "summarizeTasksByStatus"
 		},
-		"233": {
-			"packageName": "mcp-typescribe",
+		"235": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "kopiera"
 		},
-		"234": {
-			"packageName": "mcp-typescribe",
+		"236": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "formatTask"
 		},
-		"235": {
-			"packageName": "mcp-typescribe",
+		"237": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "isAdmin"
 		},
-		"236": {
-			"packageName": "mcp-typescribe",
+		"238": {
+			"packageName": "@iflow-mcp/mcp-typescribe",
 			"packagePath": "src/sample-api/utils.ts",
 			"qualifiedName": "calculateEstimatedCompletion"
 		}
@@ -8505,17 +8738,21 @@
 			"5": "src/sample-api/docs/documentation.md",
 			"6": "src/sample-api/taschg-maenaedscha.ts",
 			"7": "src/sample-api/types.ts",
-			"8": "src/sample-api/utils.ts"
+			"8": "src/sample-api/utils.ts",
+			"9": "src/sample-api/docs/README.md",
+			"10": "src/sample-api/docs"
 		},
 		"reflections": {
-			"1": 145,
+			"1": 147,
 			"2": 1,
-			"3": 148,
-			"4": 146,
-			"5": 147,
+			"3": 150,
+			"4": 148,
+			"5": 149,
 			"6": 6,
-			"7": 120,
-			"8": 170
+			"7": 122,
+			"8": 172,
+			"9": 0,
+			"10": 0
 		}
 	}
 }

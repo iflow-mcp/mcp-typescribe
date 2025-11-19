@@ -382,11 +382,11 @@ export function extractSection(content: string, section: string) {
   return { filteredContent, breadcrumbs };
 }
 
-function convertReflectionToDocumentId(
+function findDocumentId(
   walker: ProjectReflection | undefined,
   child: DocumentReflection,
 ) {
-  let id = 1;
+  let id = 1 as any;
   let resolved = walker?.project.files.resolve(id, walker?.project);
   while (typeof resolved !== "undefined" && resolved !== child) {
     id++;
@@ -412,7 +412,7 @@ export async function extractDocument(
   let walker = parent;
   const breadCrumbs: string[] = [];
   while (walker instanceof DocumentReflection) {
-    const id = convertReflectionToDocumentId(walker.project, walker);
+    const id = findDocumentId(walker.project, walker);
     if (id) {
       breadCrumbs.push(`[${walker.name}](${createDocLink(id)}) `);
     } else {
@@ -450,7 +450,7 @@ export async function extractDocument(
         finalResult += "## Child Pages\n\n";
         finalResult += children
           .map((child) => {
-            const id = convertReflectionToDocumentId(walker?.project, child);
+            const id = findDocumentId(walker?.project, child);
             if (id) {
               return `- [${child.name}](${createDocLink(id)})`;
             } else {

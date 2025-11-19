@@ -84,7 +84,11 @@ export class PageRank {
       }
     }
 
-    await this.executeQuery(`INSTALL ALGO; LOAD EXTENSION ALGO;`);
+    try {
+      await this.executeQuery(`INSTALL ALGO; LOAD EXTENSION ALGO;`);
+    } catch (error) {
+      console.error("Failed to install ALGO extension, continuing without it:", error);
+    }
   }
 
   /**
@@ -94,30 +98,35 @@ export class PageRank {
    */
   async computePageRanks(): Promise<Map<number, number>> {
     // Execute PageRank algorithm using Kuzu and process the result
-    return (await this.executeQuery(
-      `
-      CALL project_graph('Graph', ['Types'], ['References']);
+    try {
+      return (await this.executeQuery(
+        `
+        CALL project_graph('Graph', ['Types'], ['References']);
 
-      CALL page_rank('Graph')
-      RETURN node.id as id, rank ORDER BY rank DESC;
-    `,
-      async (result) => {
-        if (!Array.isArray(result) || result.length !== 2) {
-          throw new Error("unexpected query result");
-        }
+        CALL page_rank('Graph')
+        RETURN node.id as id, rank ORDER BY rank DESC;
+      `,
+        async (result) => {
+          if (!Array.isArray(result) || result.length !== 2) {
+            throw new Error("unexpected query result");
+          }
 
-        // Convert result to a map of type IDs to page rank scores
-        const rows = await result[1].getAll();
-        const pageRanks = new Map<number, number>();
-        for (const row of rows) {
-          const id = row["id"] as number;
-          const rank = row["rank"] as number;
-          pageRanks.set(id, rank);
-        }
+          // Convert result to a map of type IDs to page rank scores
+          const rows = await result[1].getAll();
+          const pageRanks = new Map<number, number>();
+          for (const row of rows) {
+            const id = row["id"] as number;
+            const rank = row["rank"] as number;
+            pageRanks.set(id, rank);
+          }
 
-        return pageRanks;
-      },
-    ))!;
+          return pageRanks;
+        },
+      ))!;
+    } catch (error) {
+      console.error("Failed to compute page ranks, returning empty map:", error);
+      return new Map<number, number>();
+    }
   }
 
   /**
